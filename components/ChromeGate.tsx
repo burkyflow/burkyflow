@@ -20,7 +20,9 @@ export function ChromeGate({
   return (
     <>
       {!bare && navbar}
-      <main id="main-content">{children}</main>
+      <main id="main-content" className={bare ? undefined : "pt-[var(--header-height)]"}>
+        {children}
+      </main>
       {!bare && footer}
     </>
   );

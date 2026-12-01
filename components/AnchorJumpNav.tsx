@@ -9,7 +9,7 @@ export function AnchorJumpNav({ items }: { items: AnchorItem[] }) {
   return (
     <nav
       aria-label="On this page"
-      className="sticky top-16 z-40 border-y border-border bg-white/80 backdrop-blur-md"
+      className="sticky top-[var(--header-height)] z-40 border-y border-border bg-white/80 backdrop-blur-md"
     >
       <div className="container-page">
         <ul className="flex gap-1 overflow-x-auto py-2 [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">

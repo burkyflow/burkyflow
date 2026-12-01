@@ -252,7 +252,7 @@ export function Navbar() {
   }, [open]);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 100);
+    const onScroll = () => setScrolled(window.scrollY > 10);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -272,20 +272,18 @@ export function Navbar() {
 
   return (
     <>
+    {/* Fixed bar: transparent only at the very top of the page, otherwise a blurred white
+        surface so page content never shows through the links. Pages start below it via
+        the --header-height padding on <main>. */}
     <header
       className={cn(
-        "sticky top-0 z-50 w-full transition-all duration-300 ease-out",
-        scrolled ? "px-3 pt-3 sm:px-4" : "px-0 pt-0"
+        "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ease-out",
+        scrolled
+          ? "border-border/70 bg-white/85 shadow-[0_1px_12px_rgba(0,0,0,0.06)] backdrop-blur-xl"
+          : "border-transparent bg-transparent"
       )}
     >
-      <nav
-        className={cn(
-          "relative mx-auto grid h-16 grid-cols-[auto_1fr_auto] items-center gap-4 transition-all duration-300 ease-out md:h-[4.75rem]",
-          scrolled
-            ? "max-w-6xl rounded-full border border-border/70 bg-white/80 px-5 shadow-soft-lg backdrop-blur-xl sm:px-6 2xl:max-w-[84rem]"
-            : "container-page border border-transparent bg-transparent"
-        )}
-      >
+      <nav className="container-page relative grid h-[var(--header-height)] grid-cols-[auto_1fr_auto] items-center gap-4">
         <HomeLink className="inline-flex items-center rounded-lg">
           {/* Pre-sized WebP logo; skips the image optimizer on purpose. */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
