@@ -29,7 +29,9 @@ if (history < MIN_HISTORY) {
 // Every file that can change what a page says.
 const walk = (dir, keep) =>
   readdirSync(dir).flatMap((name) => {
-    const p = join(dir, name);
+    // Forward slashes on every OS: the sitemap looks files up by these keys, and
+    // Windows backslashes would silently drop every date.
+    const p = join(dir, name).replaceAll("\\", "/");
     return statSync(p).isDirectory() ? walk(p, keep) : keep(p) ? [p] : [];
   });
 const files = [

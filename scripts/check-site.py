@@ -65,15 +65,18 @@ def main():
     root=ET.fromstring(xml)
     # A sitemap index points at section sitemaps; collect every page URL from all of them.
     if root.tag == NS+"sitemapindex":
-        locs=[]
+        locs=[]; dated=0
         for n in root.iter(NS+"loc"):
             st,child,_=fetch(urllib.parse.urlsplit(n.text).path)
             if st != 200: raise SystemExit("Child sitemap unavailable: "+n.text)
-            locs+=[c.text for c in ET.fromstring(child).iter(NS+"loc")]
+            section=ET.fromstring(child)
+            locs+=[c.text for c in section.iter(NS+"loc")]; dated+=len(list(section.iter(NS+"lastmod")))
     else:
-        locs=[n.text for n in root.iter(NS+"loc")]
+        locs=[n.text for n in root.iter(NS+"loc")]; dated=len(list(root.iter(NS+"lastmod")))
     paths={urllib.parse.urlsplit(l).path or "/" for l in locs}
-    errors=[]; pages={}; assets=set(); anchors=[]; external=set()
+    errors=[]
+    if dated != len(locs): errors.append(f"/sitemap.xml: {len(locs)-dated} of {len(locs)} pages have no last-modified date; run npm run lastmod")
+    pages={}; assets=set(); anchors=[]; external=set()
     paid={f"/for/{industry}" for industry in ("home-services", "healthcare", "real-estate", "automotive", "professional-firms")}
     aliases={f"/lp/{city}/{niche}" for niche,city in (("hvac","houston"),("plumbing","san-antonio"),("real-estate","charleston"),("dental","greenville"),("roofing","houston"))}
     pending=paths | paid | aliases

@@ -25,6 +25,7 @@ BurkyFlow serves clients remotely across the United States, with focus metros in
  - [All answering services](https://www.burkyflow.com/answering-service)
  - [HVAC Answering Service](https://www.burkyflow.com/answering-service/hvac): No-heat triage, on-call paging, tune-up booking.
  - [Plumbing Answering Service](https://www.burkyflow.com/answering-service/plumbing): Burst pipes, address capture, dispatch.
+ - [Auto Repair Answering Service](https://www.burkyflow.com/answering-service/auto-repair): Vehicle intake, drop-off booking, towing rule.
  - [Dental Answering Service](https://www.burkyflow.com/answering-service/dental): New-patient and hygiene booking, urgent pain calls.
  - [Medical Office Answering Service](https://www.burkyflow.com/answering-service/medical-office): Emergency rules, refills, referrals, scheduling.
  - [Law Firm Answering Service](https://www.burkyflow.com/answering-service/law-firm): After-hours intake, deadlines, consultations.

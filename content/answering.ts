@@ -614,6 +614,100 @@ export const answeringPages: AnsweringPage[] = [
     industry: "real-estate",
     posts: ["book-more-jobs-after-hours-missed-calls", "stop-every-simultaneous-missed-call-answering", "ai-receptionist-or-ai-agent"],
   },
+  {
+    slug: "auto-repair",
+    name: "Auto Repair Answering Service",
+    seoTitle: "Auto Repair Answering Service for Busy Shops",
+    seoDescription:
+      "An auto repair answering service that picks up while your crew is in the bays, takes the vehicle details and symptoms, and books the drop-off.",
+    h1: "Auto repair answering service for calls that come in while you are under a car",
+    lead: "The phone rings while your advisor is at the counter and your techs have their hands full. An AI receptionist picks up, gets the vehicle and the problem, and books the drop-off.",
+    intro: [
+      "A repair shop's phone is busiest when the shop is. Drop-offs in the morning and pickups in the late afternoon put customers at the counter and callers on the line at the same time, and one service advisor cannot talk to both. The caller with a grinding noise tries the next shop.",
+      "An automotive answering service has to do more than write down a name and number. A useful intake has the year, make, and model, what the car is doing, whether it can be driven, and when the owner can bring it in. Our AI receptionist asks for those details, books the visit by your shop's rules, and leaves diagnosis and pricing to your people.",
+    ],
+    calls: [
+      {
+        call: "New problem: a noise, a leak, or a warning light",
+        ai: "Takes year, make, model, mileage, and symptoms in the caller's own words, then offers a drop-off time",
+        team: "A booked visit with intake notes the technician can read before the car arrives",
+      },
+      {
+        call: "Car will not start, or does not feel safe to drive",
+        ai: "Asks where the car is and whether everyone is safe, then follows your towing rule",
+        team: "An alert with the location, the vehicle, and a callback number",
+      },
+      {
+        call: "Oil change, tires, brakes, or scheduled maintenance",
+        ai: "Books the service into the slots you set aside for quick jobs",
+        team: "An appointment on the calendar and a reminder scheduled for the customer",
+      },
+      {
+        call: "\"Is my car ready?\"",
+        ai: "Takes the name and vehicle and passes the question to your advisor",
+        team: "One clear message to answer instead of a string of voicemails",
+      },
+      {
+        call: "Approving or declining an estimate",
+        ai: "Transfers to the advisor, or books a callback if nobody is free",
+        team: "A flagged call, so a car on a lift is not left waiting for an answer",
+      },
+    ],
+    setup: [
+      {
+        title: "Set capacity by job type",
+        detail: "Ten oil changes and ten diagnostics are very different days. You decide how many of each you take, and the receptionist books within those limits.",
+      },
+      {
+        title: "List what you work on",
+        detail: "Tell us the makes, services, and vehicle types you turn away, such as diesel, hybrid, or heavy trucks. Those callers hear it on the phone, not at your counter.",
+      },
+      {
+        title: "Agree on what it may say about price",
+        detail: "It can state your diagnostic fee and any fixed-price services you approve. For everything else it explains that the shop needs to see the car first.",
+      },
+      {
+        title: "Choose when it picks up",
+        detail: "Common starting points are after closing, weekends, and any call your counter has not answered after a few rings. Your number stays the same.",
+      },
+    ],
+    limitsHeading: "What stays with your advisors and technicians",
+    limits: [
+      "Diagnosis over the phone. It records symptoms and does not guess at the cause.",
+      "Estimates and repair approvals. A customer agreeing to spend money should be talking to your advisor.",
+      "Whether a car is safe to drive. It can suggest not driving and offer your towing contact, and the judgment belongs to a technician.",
+      "Comebacks and complaints. Those callers go to a person, with the call notes attached.",
+    ],
+    compareHeading: "AI or a live automotive answering service?",
+    compare: [
+      "A live answering service gives callers a human voice, which matters to customers who are stressed about a breakdown. Ask how the operators handle vehicle details, because a message that says \"car making noise, call back\" leaves your advisor to start the conversation again.",
+      "An AI receptionist asks the same intake questions on every call, can answer several callers during the morning rush, and can book against your calendar. It is a weaker fit for shops where most calls are about cars already in the bay, since those need someone who can walk over and look. Check a week of your own calls to see which kind you get.",
+    ],
+    faqs: [
+      {
+        q: "How much does an auto repair answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or booking into your calendar and updating your records. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it connect to our shop management software?",
+        a: "Often, but it depends on what your software allows. Tell us which system you run and we will confirm what is possible before you commit. If it cannot be connected directly, bookings can go to a shared calendar and call summaries to text or email.",
+      },
+      {
+        q: "Will it quote repairs over the phone?",
+        a: "Only the fixed prices you approve, such as a diagnostic fee or a standard oil change. For anything else it books the car in, so your advisor can quote after an inspection.",
+      },
+      {
+        q: "Can it handle several calls during the morning rush?",
+        a: "Yes. Each caller is answered separately, so someone calling at 8 AM does not wait behind another call or reach a busy line.",
+      },
+      {
+        q: "Does it work for mobile mechanics and body shops?",
+        a: "Yes, with different questions. A mobile mechanic needs the address and room to work around the vehicle. A body shop needs photos, insurance details, and an estimate appointment. We write the call flow around the work you do.",
+      },
+    ],
+    industry: "automotive",
+    posts: ["stop-every-simultaneous-missed-call-answering", "declined-repair-is-a-financing-lead", "increase-repeat-bookings-database-reactivation-strategies"],
+  },
 ];
 
 export const getAnsweringPage = (slug: string) => answeringPages.find((p) => p.slug === slug);

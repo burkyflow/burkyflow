@@ -78,6 +78,7 @@ Why it matters: A pile of disconnected tools is fragile; one owned system is rel
 Each page lists the calls that trade gets, what the AI Receptionist does with each, and what stays with staff.
  - HVAC Answering Service (no-heat triage, on-call paging, tune-up booking): https://www.burkyflow.com/answering-service/hvac
  - Plumbing Answering Service (burst pipes, address capture, dispatch): https://www.burkyflow.com/answering-service/plumbing
+ - Auto Repair Answering Service (vehicle intake, drop-off booking, towing rule): https://www.burkyflow.com/answering-service/auto-repair
  - Dental Answering Service (new-patient and hygiene booking, urgent pain calls): https://www.burkyflow.com/answering-service/dental
  - Medical Office Answering Service (emergency rules, refills, referrals, scheduling): https://www.burkyflow.com/answering-service/medical-office
  - Law Firm Answering Service (after-hours intake, deadlines, consultations): https://www.burkyflow.com/answering-service/law-firm
