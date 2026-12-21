@@ -140,13 +140,16 @@ Volumes and difficulty from OpenSEO; page one checked the same day. Google shows
 | law firm answering service / legal answering service | 1,000 / 480 | 18 / 9 | `/answering-service/law-firm`. Done. Hardest of the six: bar association pages and legal specialists hold page one. |
 | medical office answering service / answering service for medical offices | 720 | 0 | `/answering-service/medical-office`. Done. |
 | plumber, plumbing answering service | 590 | 0 | `/answering-service/plumbing`. Done. |
-| real estate answering service | 880 | 0 | Not used yet. Possible seventh page. |
+| automotive answering service | 210 | 19 | `/answering-service/auto-repair`. Done Dec 22. OpenSEO has no volume for "auto repair answering service", but Search Console shows demand (see below). |
+| real estate answering service | 880 | 0 | Not used yet. Possible eighth page. |
 | ai receptionist for dental office / for medical office | 480 / 210 | 0 / 15 | `/industries/healthcare` title and H1. Done. |
 | ai receptionist for real estate | 170 | 0 | Not used yet. |
 | ai automation services | 720 | 0 | Not used yet. |
 | aeo services / answer engine optimization services | 480 / 720 | 3 / 24 | AEO service page title. Done. |
 
 - **Do not target "medical answering service"** (5,400). Page one is Medical Answering Services, New York's Medicaid transport company, so searchers want something else.
+- **Auto repair (Dec 22).** `/industries/automotive` is shown for "ai answering service for auto shops" (69 impressions in three months, position 35), "ai receptionist for car repair shops" (28, 19) and similar, with no clicks. Page one for "auto repair answering service" is mostly trade pages from AI vendors. The answering service page takes the "answering service" phrases; `/industries/automotive` keeps "AI receptionist for auto repair shops".
+- **"AI receptionist vs answering service" blog (Dec 22).** Three months in Search Console: "ai answering service" 587 impressions at position 35, "ai receptionist vs answering service" 42 at 15.5, "ai virtual receptionist vs live answering service" 21 at 5.8, plus many question-style searches at 4 to 10. Rewritten to answer first, with a comparison table and sections on drawbacks, hybrid setups, and after-hours cover. "ai answering service" itself belongs to the small business blog.
 - `/missed-calls` ranked 4th for "missed call recovery for small business" on Dec 21. Keep its title and H1.
 
 ## Suggested new blogs, in order of value

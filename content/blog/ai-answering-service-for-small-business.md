@@ -68,6 +68,6 @@ A provider that cannot answer the last question is selling software, not a servi
 
 ## Who it suits
 
-Any business that lives on the phone and cannot answer every call: HVAC, plumbing, electrical, and roofing companies; dental and medical practices; auto repair shops; law firms; real estate teams; staffing firms. The common thread is that the caller wants to book something, and the business loses the job if nobody picks up. The calls themselves differ a lot, so we keep separate pages for [HVAC](/answering-service/hvac), [plumbing](/answering-service/plumbing), [dental](/answering-service/dental), and [other trades](/answering-service).
+Any business that lives on the phone and cannot answer every call: HVAC, plumbing, electrical, and roofing companies; dental and medical practices; auto repair shops; law firms; real estate teams; staffing firms. The common thread is that the caller wants to book something, and the business loses the job if nobody picks up. The calls themselves differ a lot, so we keep separate pages for [HVAC](/answering-service/hvac), [plumbing](/answering-service/plumbing), [auto repair](/answering-service/auto-repair), [dental](/answering-service/dental), and [other trades](/answering-service).
 
 If you are weighing an AI answering service against a live one, read [AI receptionist vs. answering service: how to choose](/blog/ai-receptionist-vs-answering-service). For pricing on your own call volume, [book a call](/contact) and we will look at your call logs together.
