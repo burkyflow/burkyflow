@@ -2,6 +2,7 @@
 title: "Lost revenue from missed calls: how to recover it"
 seoTitle: "Lost Revenue From Missed Calls: How to Recover"
 slug: "missed-calls-are-lost-revenue"
+category: "Missed Calls"
 metaDescription: "Lost revenue from missed calls: measure it with your own call logs, then recover it with AI call answering, missed call text back, and follow-up."
 date: "2026-10-22"
 updated: "2026-11-02"
@@ -39,6 +40,8 @@ For example, 40 qualified missed inquiries, a hypothetical 25% recovery-to-booki
 5. Connect summaries and bookings to your [CRM and lead pipeline](/services/crm-lead-systems).
 6. Test urgent calls, unavailable slots, and out-of-scope requests before launch.
 7. Review completed bookings and call quality, then adjust the rules.
+
+Two of those gaps have their own guides: [after-hours calls](/blog/book-more-jobs-after-hours-missed-calls) and [several calls arriving at once](/blog/stop-every-simultaneous-missed-call-answering).
 
 ## Does AI call answering replace the front desk?
 

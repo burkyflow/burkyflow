@@ -44,7 +44,7 @@ export const services: Service[] = [
     lead: "Most missed calls go to a competitor who picked up second. A human-sounding AI voice answers on the first ring, qualifies the caller, and books the job straight into your calendar.",
     intro: [
       "A study by 411 Locals found that 62% of calls to small businesses went unanswered. A caller who cannot get through rarely waits; they dial the next business on the list.",
-      "Our AI receptionist removes that leak. It answers instantly, every hour of every day, speaks in your tone, handles the back-and-forth a real caller expects, and books qualified jobs directly onto your calendar. When a call genuinely needs a person, it routes to one.",
+      "Our 24/7 AI receptionist removes that leak. It answers instantly, speaks in your tone, handles the back-and-forth a real caller expects, and books qualified jobs directly onto your calendar. When a call genuinely needs a person, it routes to one.",
       "Think of it as an AI answering service that does more than take messages: it is an AI virtual receptionist that qualifies, books, and follows up, built for HVAC, plumbing, dental, legal, automotive, and other businesses that live on the phone.",
       "Vendors call this an AI voice agent, an AI phone agent, or AI receptionist software. The label matters less than the setup: we configure it to your rules, connect it to your calendar and CRM, and keep it working after launch, so you get a managed service rather than another tool to run.",
     ],
@@ -96,7 +96,7 @@ export const services: Service[] = [
       },
       {
         q: "Will the AI voice sound robotic?",
-        a: "No. It is configured to match how your business talks, handles real back-and-forth, and hands off to a human when a call needs one.",
+        a: "No. This is not an automated receptionist reading out a phone menu. It is configured to match how your business talks, handles real back-and-forth, and hands off to a human when a call needs one.",
       },
       {
         q: "What happens with an emergency call?",
@@ -202,8 +202,8 @@ export const services: Service[] = [
     name: "CRM and Lead Systems",
     seoTitle: "GoHighLevel CRM for Service Businesses",
     seoDescription:
-      "A lead management system on GoHighLevel for service businesses: every call, form, and text in one pipeline with automated follow-up and honest reporting.",
-    h2: "A CRM and lead system that actually gets used",
+      "GoHighLevel CRM for service businesses: a lead management system with every call, form, and text in one pipeline, automated follow-up, and honest reporting.",
+    h2: "A GoHighLevel CRM for service businesses that actually gets used",
     lead: "Leads leak when they live across a phone, an inbox, and three apps. We build one pipeline where every lead is captured, routed, and followed up automatically.",
     intro: [
       "When leads are scattered across a phone, an inbox, sticky notes, and three different apps, follow-up depends on someone remembering. That is how good leads go cold and why most teams cannot tell which source actually drives revenue.",
@@ -227,7 +227,7 @@ export const services: Service[] = [
     benefits: [
       {
         title: "Every lead in one place",
-        detail: "Calls, forms, ads, and chats land in a single pipeline with the source attached.",
+        detail: "Calls, texts, forms, ads, and chats land in a single pipeline with the source attached, so you get an omnichannel CRM instead of five inboxes.",
       },
       {
         title: "Speed-to-lead automation",
@@ -254,7 +254,7 @@ export const services: Service[] = [
       },
       {
         q: "Do I have to switch CRMs?",
-        a: "Not necessarily. We work with the common service-business CRMs. If your current tool fits, we build on it; if it is holding you back, we will tell you.",
+        a: "Not necessarily. We work with the common service-business CRMs. If your current tool fits, whether that is a contractor CRM or a field service CRM, we build on it; if it is holding you back, we will tell you.",
       },
       {
         q: "Will my team actually use it?",
@@ -352,13 +352,15 @@ export const services: Service[] = [
     icon: Search,
     eyebrow: "Be the answer",
     name: "Answer Engine Optimization",
-    h2: "Get recommended by AI search, not just ranked on Google",
+    seoTitle: "Answer Engine Optimization (AEO) Services",
+    h2: "Answer Engine Optimization (AEO): get recommended by AI search",
     lead: "Buyers now ask ChatGPT, Gemini, and AI search for a recommendation. We structure your site and content so answer engines cite you as the trusted local choice.",
     seoDescription:
-      "Answer engine optimization: we structure your site and content so ChatGPT, Gemini, and AI search cite your business as the trusted local choice.",
+      "Answer engine optimization (AEO) and generative engine optimization for service businesses: we help ChatGPT, Gemini, and Google AI answers cite you.",
     intro: [
       "Search behavior is shifting. More buyers ask an AI assistant for a recommendation than ever before, and the assistant answers with a short list of named providers. If you are not on that list, you are invisible, no matter how you rank on a traditional results page.",
       "Answer engine optimization makes your business easy for AI to understand, trust, and cite. We structure your site with clean schema and entity data, shape content into the answers these engines look for, and build consistent factual coverage so you become the recommended choice.",
+      "You will also see this work called generative engine optimization (GEO) or AI SEO. The labels differ, but the goal is the same: when a buyer asks an assistant who to call, it finds clear facts about your business and has a reason to name you.",
     ],
     steps: [
       {
@@ -398,6 +400,10 @@ export const services: Service[] = [
       "A durable content and schema foundation that compounds",
     ],
     faqs: [
+      {
+        q: "What does AI search optimization include?",
+        a: "An audit of how assistants such as ChatGPT, Gemini, and Google AI Overviews describe your business today, structured data and consistent business details, content written around the questions buyers ask, and citations on other trusted sites. On an ongoing plan we also track which prompts surface you and which competitors are mentioned alongside.",
+      },
       {
         q: "How is this different from SEO?",
         a: "Traditional SEO targets ranked links. Answer engine optimization targets being cited inside the answer an AI assistant generates, which is a different and increasingly important surface.",

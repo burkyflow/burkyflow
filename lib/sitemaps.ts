@@ -3,6 +3,7 @@ import { services } from "@/content/services";
 import { branches, allBundles } from "@/content/catalogue";
 import { caseStudies } from "@/content/case-studies";
 import { wedges } from "@/content/wedges";
+import { answeringPages } from "@/content/answering";
 import { industries } from "@/content/industries";
 import { posts } from "@/content/blog";
 import { knownCombos, getNiche, getCity } from "@/content/geo";
@@ -31,6 +32,7 @@ const HOME = ["app/page.tsx", "components/Hero.tsx", "components/TrustedBy.tsx",
 const SERVICE = ["app/services/[slug]/page.tsx", "content/services.ts"];
 const BRANCH = ["components/BranchPage.tsx", "content/catalogue.ts"];
 const INDUSTRY = ["app/industries/[slug]/page.tsx", "content/industries.ts"];
+const ANSWERING = ["app/answering-service/[trade]/page.tsx", "content/answering.ts"];
 const CASE = ["app/case-studies/[slug]/page.tsx", "content/case-studies.ts"];
 const WEDGE = ["app/wedges/[slug]/page.tsx", "content/wedges.ts"];
 const BUNDLE = ["app/bundles/[slug]/page.tsx", "content/catalogue.ts"];
@@ -65,6 +67,10 @@ export function sitemapSections(): SitemapSection[] {
   ];
 
   const industryEntries = industries.map((i) => ({ url: u(`/industries/${i.slug}`), lastmod: fileDate(...INDUSTRY), priority: 0.8 }));
+  const answeringEntries: SitemapEntry[] = [
+    { url: u("/answering-service"), lastmod: fileDate("app/answering-service/page.tsx", "content/answering.ts"), priority: 0.8 },
+    ...answeringPages.map((p) => ({ url: u(`/answering-service/${p.slug}`), lastmod: fileDate(...ANSWERING), priority: 0.8 })),
+  ];
   const caseEntries = caseStudies.map((c) => ({ url: u(`/case-studies/${c.slug}`), lastmod: fileDate(...CASE), priority: 0.8 }));
   const blogEntries = posts.map((p) => ({
     url: u(`/blog/${p.slug}`),
@@ -81,6 +87,7 @@ export function sitemapSections(): SitemapSection[] {
     { id: "pages", entries: pages },
     { id: "services", entries: serviceEntries },
     { id: "industries", entries: industryEntries },
+    { id: "answering-services", entries: answeringEntries },
     { id: "case-studies", entries: caseEntries },
     { id: "blog", entries: blogEntries },
     { id: "bundles", entries: bundleEntries },

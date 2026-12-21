@@ -10,22 +10,22 @@ Rules: one primary phrase per page, used in the search title, the H1 or first pa
 |---|---|---|---|
 | ai receptionist | 74,000 | 33 | Primary. Search title, H1, menu label. Done. |
 | ai receptionist for small business | 3,600 | 32 | Search title. Done. |
-| ai answering service | 5,400 | 29 | Secondary on the page; primary for a new blog. GSC: 177 impressions at position 76, so demand exists and the site does not rank yet. |
+| ai answering service | 5,400 | 29 | Secondary on the page (body and FAQ, done); primary for a new blog. GSC: 177 impressions at position 76, so demand exists and the site does not rank yet. |
 | ai phone answering service | 3,600 | 18 | Description and body. Done. |
 | ai virtual receptionist | 2,900 | 25 | Body. Done. Candidate for its own blog. |
 | ai answering service for business | 2,400 | 29 | New blog. |
-| automated receptionist | 320 | 18 | Body, once. |
+| automated receptionist | 320 | 18 | Voice FAQ on the page. Done. |
 | ai receptionist cost / pricing | 210 / 110 | 7 / 10 | FAQ on the page (done); candidate for its own blog. |
-| 24 7 ai receptionist | 50 | – | Body. |
+| 24 7 ai receptionist | 50 | – | Body. Done. |
 
 ## Missed calls (`/missed-calls`, missed-calls blog)
 
 | Phrase | Volume / GSC | Difficulty | Use |
 |---|---|---|---|
-| missed call recovery for small business | GSC 54 impressions, position 29 | – | Primary for /missed-calls. Title done; add a short section using the exact phrase. |
+| missed call recovery for small business | GSC 54 impressions, position 29 | – | Primary for /missed-calls. Title, H1, description, and section. Done. |
 | lost revenue from missed calls | GSC 16 impressions, position 14 | – | Primary for the missed-calls blog. Done. |
-| missed call text back | 480 | 8 | Section on /missed-calls and the blog. Blog line added. |
-| missed call recovery system | GSC 7 impressions, position 81 | – | H2 on /missed-calls. |
+| missed call text back | 480 | 8 | Section on /missed-calls and the blog. Done. |
+| missed call recovery system | GSC 7 impressions, position 81 | – | H2 on /missed-calls. Done. |
 | after hours answering service | 1,600 | 0 | Primary for the after-hours blog. Done. |
 | 24/7 answering service | 1,300 | 37 | Secondary in the after-hours blog. |
 | call triage | 260 | 0 | Primary for the lead-triage blog. Done. |
@@ -47,9 +47,9 @@ Rules: one primary phrase per page, used in the search title, the H1 or first pa
 |---|---|---|---|
 | database reactivation services for home services businesses | GSC 7 impressions, position 15 | – | Service page title. Done. |
 | database marketing | 720 | 9 | Repeat-bookings blog title. Done. Secondary on the reactivation page. |
-| lead management system | 390 | 19 | Centralize-CRM blog title. Done. Secondary on the CRM page. |
-| crm for service business | 170 | 16 | H2 on the CRM page. |
-| omnichannel crm | 110 | 1 | Body on the CRM page. |
+| lead management system | 390 | 19 | Centralize-CRM blog title. Done. Secondary on the CRM page (description and body). Done. |
+| crm for service business | 170 | 16 | CRM page title, H1, and description, as "CRM for service businesses". Done. |
+| omnichannel crm | 110 | 1 | Benefit card on the CRM page. Done. |
 | old leads / dead leads | 110 / 90 | 0 | Blog titles. Done. |
 | quote follow up | 140 | 0 | Estimate blog title. Done. |
 | repeat customers | 480 | 15 | Body in the repeat-bookings blog. |
@@ -59,12 +59,12 @@ Rules: one primary phrase per page, used in the search title, the H1 or first pa
 
 | Phrase | Volume | Difficulty | Use |
 |---|---|---|---|
-| aeo | 27,100 | 36 | Service page title and H1 should say "Answer Engine Optimization (AEO)". |
-| generative engine optimization | 4,400 | 44 | Service page body and description. |
-| answer engine optimization | 2,400 | 43 | Service page primary. Blog title done. |
-| ai search optimization | 1,300 | 32 | Service page H2. |
+| aeo | 27,100 | 36 | Service page title, H1, and description say "Answer Engine Optimization (AEO)". Done. |
+| generative engine optimization | 4,400 | 44 | Service page body and description. Done. |
+| answer engine optimization | 2,400 | 43 | Service page primary: title, H1, and description. Done. Blog title done. |
+| ai search optimization | 1,300 | 32 | Service page FAQ question (the template has no per-service H2). Done. |
 | llm seo | 720 | 12 | Cited-expert blog title. Done. |
-| ai overviews seo | 90 | 32 | Body. |
+| ai overviews seo | 90 | 32 | Skipped as an exact phrase (reads badly). "Google AI Overviews" is in the service page FAQ. |
 
 ## Automation and n8n blogs
 
@@ -82,10 +82,10 @@ Rules: one primary phrase per page, used in the search title, the H1 or first pa
 
 | Phrase | Volume | Difficulty | Use |
 |---|---|---|---|
-| ai receptionist for hvac / plumbers | 50 / 40 | 0 | Home Services title. Done. |
-| ai medical receptionist / ai dental receptionist | 140 / 260 | 6 / 22 | Healthcare title. Done. |
-| ai receptionist for law firms | 260 | 3 | Professional Firms title. Done. |
-| ai receptionist for property management | 110 | – | Add to the Real Estate page body. |
+| ai receptionist for hvac / plumbers | 50 / 40 | 0 | Home Services title, H1 (as home service businesses), and description. Done. |
+| ai medical receptionist / ai dental receptionist | 140 / 260 | 6 / 22 | Healthcare page body: medical in the intro, dental in the AI Receptionist card. Done. |
+| ai receptionist for law firms | 260 | 3 | Professional Firms H1 and description; title says "Law and Professional Firms". Done. |
+| ai receptionist for property management | 110 | – | Real Estate page body. Done. |
 | car dealership bad credit | 14,800 | 0 | Subprime BDC blog title. Done. |
 | auto loan refinance / refinance car loan | 135,000 each | 28–29 | BDC refinance blogs. Done. |
 | auto loan pre approval | 60,500 | 26 | BDC pre-approval blogs. Done. |
@@ -97,36 +97,57 @@ Rules: one primary phrase per page, used in the search title, the H1 or first pa
 | Phrase | Volume | Difficulty | Use |
 |---|---|---|---|
 | ai call center | 49,500 | 22 | Blog: "AI Call Center for Small Businesses" framed around the AI receptionist. High volume, commercial intent. |
-| ai voice agent | 40,500 | 41 | Secondary phrase on the AI Receptionist page and in voice blogs. |
-| ai seo | 6,600 | 43 | Secondary on the AEO page and AI search blogs. |
+| ai voice agent | 40,500 | 41 | Secondary phrase on the AI Receptionist page (done) and in voice blogs. |
+| ai seo | 6,600 | 43 | Secondary on the AEO page (done) and AI search blogs. |
 | google business profile optimization | 6,600 | 49 | Blog for local service pros; links to the AEO page. |
-| medical answering service | 5,400 | **0** | Healthcare page body and FAQ; blog "Medical Answering Service: AI or Live?" |
+| medical answering service | 5,400 | **0** | Dropped Dec 21: the results are a Medicaid transport company, not this service. See the third research pass. |
 | ai automation agency | 4,400 | 19 | Homepage and About descriptions: BurkyFlow is an AI automation agency for service businesses. |
-| go high level crm / highlevel crm | 3,600 / 3,600 | 23 / **0** | CRM page title and body (GoHighLevel build-outs). Blog on choosing and setting up HighLevel CRM. |
+| go high level crm / highlevel crm | 3,600 / 3,600 | 23 / **0** | CRM page: "GoHighLevel CRM" in title, H1, and description, "HighLevel CRM" in the FAQ. Done. The "go high level" spelling is skipped. Blog on choosing and setting up HighLevel CRM. |
 | ai phone agent | 2,400 | 41 | Secondary in voice blogs. |
 | voice ai for business | 2,400 | 15 | Blog: "Voice AI for Business: What It Can Do on the Phone Today". |
-| recruiting crm / recruiting automation | 2,400 / 480 | 33 / 12 | Staffing page body; blog on recruiting automation. |
-| ai for law firms | 1,900 | 18 | Professional Firms page body; blog "AI for Law Firms: Intake, Follow-Up, Scheduling". |
-| automotive ai / ai for car dealerships | 1,300 / 140 | 17 / 7 | Automotive and Auto Finance page bodies; secondary in BDC blogs. |
+| recruiting crm / recruiting automation | 2,400 / 480 | 33 / 12 | Recruiting automation is the Staffing page primary (title, H1, description); recruiting CRM in the body. Done. Blog on recruiting automation. |
+| ai for law firms | 1,900 | 18 | Professional Firms page body. Done. Blog "AI for Law Firms: Intake, Follow-Up, Scheduling". |
+| automotive ai / ai for car dealerships | 1,300 / 140 | 17 / 7 | Automotive and Auto Finance page bodies. Done. Secondary in BDC blogs. |
 | ai scheduling assistant / ai appointment setter / ai appointment booking | 1,000 / 590 / 140 | 24 / 4 / 5 | Blog: "AI Appointment Setter: How Booking Works on the Call". |
-| roofing lead generation / hvac lead generation / plumbing lead generation | 1,000 / 720 / 110 | 8 / **0** / **0** | Home Services page trade sections; blog per trade on lead generation through answered calls and reactivation. |
+| roofing lead generation / hvac lead generation / plumbing lead generation | 1,000 / 720 / 110 | 8 / **0** / **0** | Home Services page trade sections. Done. Blog per trade on lead generation through answered calls and reactivation. |
 | speed to lead | 1,000 | 33 | Blog title for the 5-minute-rule topic (BDC blog exists; a general one for service businesses). |
 | answering service for small business | 880 | 27 | Secondary in the AI answering service blog. |
 | n8n vs zapier / n8n vs make | 720 / 320 | 10 / 8 | Two comparison blogs for the automation audience. |
-| plumber answering service / answering service for plumbers / hvac answering service / dental answering service / answering service for contractors | 590 / 590 / 480 / 390 / 320 | **0–2** | Trade pages and one blog per trade: "HVAC Answering Service: AI vs Live", "Plumber Answering Service", "Dental Answering Service". |
-| ai receptionist software | 480 | 8 | AI Receptionist page body; blog "AI Receptionist Software vs a Managed Service". |
+| plumber answering service / answering service for plumbers / hvac answering service / dental answering service / answering service for contractors | 590 / 590 / 480 / 390 / 320 | **0–2** | HVAC and plumber: Home Services trade sections; contractors: Home Services intro; dental: Healthcare intro. Done. One blog per trade: "HVAC Answering Service: AI vs Live", "Plumber Answering Service", "Dental Answering Service". |
+| ai receptionist software | 480 | 8 | AI Receptionist page body. Done. Blog "AI Receptionist Software vs a Managed Service". |
 | virtual receptionist service / for small business | 1,600 / 390 | 41 | Secondary in receptionist blogs. |
-| real estate isa | 390 | **0** | Blog: "AI as Your Real Estate ISA: Lead Follow-Up Without Hiring". |
+| real estate isa | 390 | **0** | Real Estate page body. Done. Blog: "AI as Your Real Estate ISA: Lead Follow-Up Without Hiring". |
 | local seo for contractors | 390 | **0** | Blog, links to the AEO page. |
 | chatgpt seo / how to rank in chatgpt | 390 / 170 | 22 / 1 | Blog: "How to Rank in ChatGPT: What Gets a Service Business Cited". |
 | gohighlevel agency / expert / automation / ai / snapshot | 320 / 210 / 170 / 260 / 170 | 0–12 | CRM page and a GoHighLevel blog series. |
-| ai automation for small business / business automation services / small business automation | 260 / 210 / 210 | 6 / **0** / 16 | Services index description and body. |
-| hvac crm / auto repair crm / contractor crm / field service crm | 260 / 170 / 390 / 260 | 0 / 1 / 31 / 24 | CRM page body; trade pages. |
-| missed call text back service | 260 | 2 | /missed-calls section (done) and the missed-calls blog. |
+| ai automation for small business / business automation services / small business automation | 260 / 210 / 210 | 6 / **0** / 16 | "Business automation services" in the Services index description and lead. Done. The other two are not used yet. |
+| hvac crm / auto repair crm / contractor crm / field service crm | 260 / 170 / 390 / 260 | 0 / 1 / 31 / 24 | Contractor CRM and field service CRM in the CRM page FAQ. Done. HVAC and auto repair CRM are not used yet. |
+| missed call text back service | 260 | 2 | /missed-calls FAQ (done) and the missed-calls blog. |
 | appointment confirmation text / dental appointment reminders / automated appointment reminders | 260 / 260 / 210 | 0 / 4 / 20 | Blog: "Appointment Confirmation Texts That Cut No-Shows". |
 | win back campaign / re-engagement campaign | 170 / 70 | 5 / 25 | Reactivation blogs and page. |
-| automated lead follow up / lead follow up automation | 110 / 90 | 2 / – | CRM page body; "AI receptionist or AI agent" blog already covers it. |
+| automated lead follow up / lead follow up automation | 110 / 90 | 2 / – | CRM page body (done); "AI receptionist or AI agent" blog already covers it. |
 | ai for plumbers / ai for hvac companies / ai for dentists / ai for real estate agents | 140 / 70 / 140 / 590 | 0 / 3 / 37 / 30 | Trade page bodies. |
+
+## Third research pass (Dec 21): answering service by trade
+
+Volumes and difficulty from OpenSEO; page one checked the same day. Google shows dedicated trade pages for these phrases, many from small companies, so each has its own page at `/answering-service/<trade>` instead of a blog post.
+
+| Phrase | Volume | Difficulty | Use |
+|---|---|---|---|
+| property management answering service | 1,900 | 0 | `/answering-service/property-management`. Done. |
+| hvac answering service | 1,000 | 0 | `/answering-service/hvac`. Done. |
+| dental answering service | 1,000 | 0 | `/answering-service/dental`. Done. |
+| law firm answering service / legal answering service | 1,000 / 480 | 18 / 9 | `/answering-service/law-firm`. Done. Hardest of the six: bar association pages and legal specialists hold page one. |
+| medical office answering service / answering service for medical offices | 720 | 0 | `/answering-service/medical-office`. Done. |
+| plumber, plumbing answering service | 590 | 0 | `/answering-service/plumbing`. Done. |
+| real estate answering service | 880 | 0 | Not used yet. Possible seventh page. |
+| ai receptionist for dental office / for medical office | 480 / 210 | 0 / 15 | `/industries/healthcare` title and H1. Done. |
+| ai receptionist for real estate | 170 | 0 | Not used yet. |
+| ai automation services | 720 | 0 | Not used yet. |
+| aeo services / answer engine optimization services | 480 / 720 | 3 / 24 | AEO service page title. Done. |
+
+- **Do not target "medical answering service"** (5,400). Page one is Medical Answering Services, New York's Medicaid transport company, so searchers want something else.
+- `/missed-calls` ranked 4th for "missed call recovery for small business" on Dec 21. Keep its title and H1.
 
 ## Suggested new blogs, in order of value
 

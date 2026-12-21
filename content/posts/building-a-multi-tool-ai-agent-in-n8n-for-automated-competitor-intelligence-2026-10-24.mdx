@@ -2,11 +2,12 @@
 title: "A Multi-Tool AI Agent in n8n for Automated Competitor Intelligence"
 seoTitle: "Competitor Price Tracking With an n8n AI Agent"
 date: "2026-10-21"
+updated: "2026-12-21"
 description: "Build a multi-tool n8n AI agent that tracks competitor pricing with Serper and Firecrawl and writes the results to Google Sheets, with change alerts."
 keywords: ["n8n", "AI Agent", "Competitor Intelligence", "Serper API", "Web Scraping", "Automation", "Market Research"]
 tags: ["Automation", "Artificial Intelligence", "Business Strategy", "n8n Tutorial"]
 slug: "building-multi-tool-ai-agent-n8n-competitor-intelligence"
-category: "AI & Automation"
+category: "AI Agents & n8n"
 faqs:
   - question: "What tools does an n8n agent need to track competitor prices?"
     answer: "A schedule trigger, a search tool such as the Serper API to find relevant pages, a scraping tool such as Firecrawl to read them, and a destination such as Google Sheets or Airtable to store the results. The AI Agent node orchestrates the tools through an LLM."
@@ -18,7 +19,7 @@ faqs:
     answer: "Use n8n's Error Trigger and error-handling nodes so a failed page does not stop the whole run, and move from a single search to a recursive loop over a list of URLs only once the basic workflow is stable."
 ---
 
-Manual competitor tracking is a significant drain on executive resources, often consuming 10 or more hours every week. Between searching for new product launches and manually recording pricing changes, the process is traditionally reactive rather than strategic. 
+Manual competitor tracking is a significant drain on executive resources, because the same searches and price checks have to be repeated every week. Between searching for new product launches and manually recording pricing changes, the process is traditionally reactive rather than strategic. 
 
 This guide provides a technical blueprint for building a multi-tool **n8n AI agent**. By leveraging the Serper API for discovery and advanced web scrapers for extraction, you can automate your market research and sync real-time data directly to Google Sheets.
 
@@ -53,6 +54,8 @@ Raw data is only valuable if it is accessible and actionable. Use the **n8n Goog
 ### V. Scaling and Maintenance
 
 As your tracking needs grow, you can transition from a single-search workflow to a recursive loop that monitors an entire list of URLs. To ensure the system remains robust, utilize **n8n’s error-handling nodes (Error Trigger)**. These nodes prevent the workflow from breaking if a competitor changes their website layout or if an API limit is reached.
+
+The same pattern works for quotes, invoices, and lead routing. Our [workflow automation service](/services/workflow-automation) connects the tools you already use and monitors the result.
 
 ### Summary of Key Takeaways
 

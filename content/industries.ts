@@ -26,12 +26,14 @@ export const industries: Industry[] = [
     slug: "home-services",
     name: "Home and Property Services",
     seoTitle: "AI Receptionist for HVAC, Plumbing and Roofing",
-    h1: "AI automation for home and property service businesses",
+    seoDescription:
+      "AI receptionist for HVAC, plumbing, roofing, and other home service businesses: answers every call 24/7, books the job, and follows up on open quotes.",
+    h1: "AI receptionist and automation for home service businesses",
     lead: "HVAC, plumbing, roofing, and lawn care live and die by who answers first and who follows up. We make sure that is always you.",
     intro: [
       "Home service businesses run on the phone. When a homeowner has no heat, a burst pipe, or storm damage, they call until someone picks up, and they hire whoever answers first. Every unanswered call is a job that can go to a competitor.",
       "We close that gap. An AI receptionist answers every call around the clock, reactivation campaigns bring back past maintenance customers, and automated workflows keep dispatch, reminders, and follow-up running without adding office staff.",
-      "If you have searched for an HVAC answering service, a plumber answering service, or an answering service for contractors, this is the modern version: an AI receptionist that answers like a person, books into your dispatch board, and costs a fraction of a live service. HVAC lead generation and plumbing lead generation start with answering the calls you already get.",
+      "If you are comparing this with an answering service for contractors, the difference is what happens on the call. The AI receptionist qualifies the caller and books the job into your dispatch board, rather than leaving you a message to return.",
     ],
     pains: [
       "Emergency calls missed after hours go straight to a competitor.",
@@ -65,15 +67,15 @@ export const industries: Industry[] = [
     trades: [
       {
         name: "HVAC",
-        calls: "No-heat and no-cool calls cluster in the first cold snap and the first heat wave, mostly outside office hours. Tune-up season is predictable months in advance.",
-        automate: "After-hours answering that books emergency calls against the on-call schedule, seasonal tune-up reminders to the install base, and maintenance plan offers at job completion.",
+        calls: "No-heat and no-cool calls cluster in the first cold snap and the first heat wave, mostly outside office hours. HVAC lead generation starts with answering them. Tune-up season is predictable months in advance.",
+        automate: "An HVAC answering service for nights and overflow that books emergency calls against the on-call schedule, seasonal tune-up reminders to the install base, and maintenance plan offers at job completion.",
         trigger: "System age and install date: filters, tune-ups, warranty end, and the repair-versus-replace conversation at the right year.",
       },
       {
         name: "Plumbing",
         calls: "Burst pipes, blocked drains, and water heater failures are same-day jobs. The caller hires whoever answers first, and voicemail loses the job.",
-        automate: "Instant answer and urgency detection, dispatch-board booking with the call summary attached, and text follow-up on quoted work that was not approved on the spot.",
-        trigger: "Declined estimates and water heater age: a repair quote that was not approved gets one follow-up with a monthly payment option.",
+        automate: "A plumber answering service that picks up instantly, detects urgency, and books onto the dispatch board with the call summary attached, plus text follow-up on quoted work that was not approved on the spot.",
+        trigger: "Declined estimates and water heater age. Good plumbing lead generation includes the work you have already quoted, so an unapproved repair gets one follow-up with a monthly payment option.",
       },
       {
         name: "Electrical",
@@ -83,7 +85,7 @@ export const industries: Industry[] = [
       },
       {
         name: "Roofing",
-        calls: "Storm damage produces hundreds of calls in a day, then silence for weeks. Insurance claims add paperwork and long follow-up chains.",
+        calls: "Storm damage produces hundreds of calls in a day, then silence for weeks, so roofing lead generation comes down to answering the surge. Insurance claims add paperwork and long follow-up chains.",
         automate: "Overflow answering during storm surges, inspection booking, and automated status updates through the claim and build process.",
         trigger: "Storm events by zip code, inspection reports without a signed contract, and roofs past the age where an inspection is worth offering.",
       },
@@ -131,13 +133,15 @@ export const industries: Industry[] = [
   {
     slug: "healthcare",
     name: "Healthcare and Practices",
-    seoTitle: "AI Medical Answering Service and Receptionist",
-    h1: "AI automation for dental, medspa, and healthcare practices",
+    seoTitle: "AI Receptionist for Medical and Dental Offices",
+    seoDescription:
+      "AI receptionist for medical offices, dental practices, and medspas: answers after-hours calls, books visits and recall, and sends clinical questions to staff.",
+    h1: "AI receptionist for medical offices, dental practices, and medspas",
     lead: "Recall lists and consult requests are revenue you already earned. We re-engage patients and book the chair without adding front-desk load.",
     intro: [
       "Practices spend heavily to acquire new patients while the recall list, full of patients who already trust them, sits untouched. At the same time, high-intent consult requests die in a contact form that someone means to call back tomorrow.",
       "We help practices recover both. Reactivation campaigns re-engage the hygiene and recall list with insurance handled on the call, and an AI voice books consults the moment a lead comes in, writing everything into your practice software.",
-      "For practices comparing a medical answering service or a dental answering service, the AI receptionist covers the same after-hours and overflow calls, books appointments and recall visits directly, sends appointment confirmation texts, and routes clinical questions to staff instead of guessing.",
+      "For practices comparing a medical answering service or a dental answering service, an AI medical receptionist covers the same after-hours and overflow calls, books appointments and recall visits directly, sends appointment confirmation texts, and routes clinical questions to staff instead of guessing.",
     ],
     pains: [
       "Hygiene and recall lists sit untouched while you buy new-patient clicks.",
@@ -156,7 +160,7 @@ export const industries: Industry[] = [
       },
       {
         service: "ai-voice-receptionist",
-        why: "Books consults the moment a request comes in and handles routine insurance and intake questions.",
+        why: "Works as an AI dental receptionist or medical front desk around the clock: books consults the moment a request comes in and handles routine insurance and intake questions.",
       },
       {
         service: "crm-lead-systems",
@@ -170,6 +174,10 @@ export const industries: Industry[] = [
     geoNiches: ["dental"],
     stat: { value: "< 5 sec", label: "to escalate emergency calls at a neurology practice, down from 2–3 minutes" },
     faqs: [
+      {
+        q: "Can this replace our medical answering service?",
+        a: "For most practices it covers the same after-hours and overflow calls, and it books the appointment during the call instead of leaving your team a message to return. Clinical questions and emergency calls are routed to a person.",
+      },
       {
         q: "Is patient communication handled appropriately?",
         a: "Yes. Messaging follows sensible consent and cadence practices with clear opt-out, and intake summaries are handled securely for your team.",
@@ -192,11 +200,15 @@ export const industries: Industry[] = [
     slug: "real-estate",
     name: "Real Estate Teams",
     seoTitle: "AI Lead Follow-Up for Real Estate Teams",
-    h1: "AI automation for real estate teams",
-    lead: "Most teams sit on hundreds of cold buyer leads. We re-engage them, qualify the warm ones, and put the appointment on your team calendar.",
+    seoDescription:
+      "AI lead follow-up for real estate teams: we re-engage cold buyer and seller leads by text, qualify the warm ones, and book them on your team calendar.",
+    h1: "AI lead follow-up for real estate teams",
+    lead: "Most teams sit on a list of cold buyer leads. We re-engage them, qualify the warm ones, and put the appointment on your team calendar.",
     intro: [
-      "The average real estate team has hundreds of buyer and seller leads that went cold simply because follow-up was too slow. Many of those people still buy or sell, usually with whoever followed up.",
+      "Real estate teams collect buyer and seller leads that go cold simply because follow-up was too slow. Many of those people still buy or sell, usually with whoever followed up.",
       "We re-engage that dead pipeline by SMS, qualify responders by timeline, motivation, and financing with an AI voice, and book the warm ones straight onto your team calendar, so agents spend time with people who are ready.",
+      "If you are weighing up hiring a real estate ISA (inside sales agent), this covers much of the same work: an instant first touch on new leads, steady follow-up on old ones, qualifying questions, and an appointment on the right calendar.",
+      "The phone side also works as an AI receptionist for property management: it answers calls at any hour, asks your questions, logs the details, and routes urgent calls to a person.",
     ],
     pains: [
       "Buyer leads go cold because no one followed up fast enough.",
@@ -251,10 +263,12 @@ export const industries: Industry[] = [
     slug: "automotive",
     name: "Automotive and Repair",
     seoTitle: "AI Receptionist for Auto Repair Shops",
-    h1: "AI automation for auto repair and service shops",
-    lead: "Most customers drift to another shop within eighteen months. We text the ones overdue for service and book them back in before they do.",
+    seoDescription:
+      "AI receptionist for auto repair shops: answers the phone when your bays are busy, books the service slot, and texts overdue customers to bring them back.",
+    h1: "AI receptionist and automation for auto repair shops",
+    lead: "Customers drift to another shop when nobody reminds them to come back. We text the ones overdue for service and book them back in before they do.",
     intro: [
-      "Roughly six in ten past customers are at a different shop within eighteen months, usually because nobody reminded them it was time to come back. The phones also go unanswered during busy bay hours, sending new callers elsewhere.",
+      "Past customers switch shops for a simple reason: nobody told them the next service was due. The phones also go unanswered during busy bay hours, sending new callers elsewhere.",
       "We text overdue customers to book them back in, and an AI voice answers the calls your team cannot, scheduling the slot and logging it into your shop software.",
       "Automotive AI, in practice, means the service phone answered at every hour, declined estimates followed up, and overdue customers brought back. The same system runs for dealership service departments and independent shops, and connects to the DMS or shop management software you already use.",
     ],
@@ -364,15 +378,15 @@ export const industries: Industry[] = [
   {
     slug: "staffing",
     name: "Staffing and Recruiting",
-    seoTitle: "AI Automation for Staffing and Recruiting Firms",
-    h1: "AI automation for staffing and recruiting firms",
+    seoTitle: "Recruiting Automation for Staffing Firms",
+    h1: "Recruiting automation for staffing firms and agencies",
     seoDescription:
-      "AI automation for staffing and recruiting firms: candidates, clients, and placements in one system, with automated follow-up that keeps placements moving.",
+      "Recruiting automation for staffing firms: candidates, clients, and placements in one system, with automated follow-up that keeps placements moving.",
     lead: "Candidates, clients, and placements live in spreadsheets and inboxes. We bring them into one system and automate the follow-up that keeps placements moving.",
     intro: [
       "Staffing teams juggle candidates, client roles, interviews, and placements across spreadsheets, inboxes, and job boards. Follow-ups slip, good candidates go to faster agencies, and nobody has a live view of the pipeline.",
       "We replace the spreadsheets with one operations system, automate candidate and client follow-up, and give the team live dashboards for every role, so recruiters spend their time placing people instead of updating records.",
-      "Recruiting automation here means a recruiting CRM that screens candidate calls, keeps candidates and clients in one pipeline, books interviews, and runs outreach to target employers without adding coordinators.",
+      "In practice, that means a recruiting CRM that keeps candidates and clients in one pipeline, an AI receptionist that screens candidate calls, automatic interview booking, and outreach to target employers, all without adding coordinators.",
     ],
     pains: [
       "Candidate and client data is spread across spreadsheets and inboxes.",
@@ -423,12 +437,14 @@ export const industries: Industry[] = [
     slug: "professional-firms",
     name: "Professional Firms",
     seoTitle: "AI Receptionist for Law and Professional Firms",
-    h1: "AI automation for law firms and professional services",
+    seoDescription:
+      "AI receptionist for law firms and professional services: captures after-hours intake calls, qualifies each inquiry, and holds a slot for follow-up.",
+    h1: "AI receptionist for law firms and professional services",
     lead: "Intake calls cluster at night, exactly when the office line rolls to voicemail. We capture them, qualify them, and protect every inquiry.",
     intro: [
       "For many professional firms, the highest-intent inquiries arrive in the evening, the moment a prospect is motivated enough to call but the office line has already rolled to voicemail. Those callers rarely call back the next morning.",
       "We put a compliance-first AI voice on the after-hours line to capture matter type and urgency, deliver a secure summary to the partner, and hold a calendar slot for next-morning follow-up, so no inquiry is lost.",
-      "AI for law firms starts with intake. The AI receptionist for law firms qualifies callers by practice area, books consultations, and follows up on unsigned engagements, while anything that needs judgment or a conflict check goes to a person.",
+      "AI for law firms starts with intake. The AI receptionist qualifies callers by practice area, books consultations, and follows up on unsigned engagements, while anything that needs judgment or a conflict check goes to a person.",
     ],
     pains: [
       "After-hours intake calls go to voicemail and never call back.",

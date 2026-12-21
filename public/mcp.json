@@ -2,7 +2,7 @@
   "schemaVersion": "2025-draft",
   "name": "BurkyFlow",
   "type": "service-catalog",
-  "description": "BurkyFlow is an AI automation agency for service businesses. We build and run AI voice receptionists, database reactivation, CRM and lead systems, workflow automation, and answer engine optimization so businesses capture every call and book more revenue.",
+  "description": "BurkyFlow is an AI automation agency for service businesses. We build and run AI receptionists, database reactivation, CRM and lead systems, workflow automation, and answer engine optimization so businesses capture every call and book more revenue.",
   "url": "https://www.burkyflow.com",
   "logo": "https://www.burkyflow.com/images/logo.png",
   "contact": {
@@ -26,7 +26,7 @@
   "services": [
     {
       "id": "ai-voice-receptionist",
-      "name": "AI Voice Receptionist",
+      "name": "AI Receptionist",
       "url": "https://www.burkyflow.com/services/ai-voice-receptionist",
       "description": "A human-sounding AI voice that answers every call, qualifies the caller, and books the job, day or night."
     },
@@ -66,6 +66,8 @@
     "Healthcare and Practices",
     "Real Estate Teams",
     "Automotive and Repair",
+    "Auto Finance and Lending",
+    "Staffing and Recruiting",
     "Professional Firms"
   ],
   "capabilities": [

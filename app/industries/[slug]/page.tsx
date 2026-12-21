@@ -11,6 +11,8 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { StatBlock } from "@/components/StatBlock";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd } from "@/components/JsonLd";
+import { AnsweringLinks } from "@/components/AnsweringLinks";
+import { answeringPagesForIndustry } from "@/content/answering";
 import { industries, getIndustry } from "@/content/industries";
 import { getService } from "@/content/services";
 import { caseStudiesForIndustry } from "@/content/case-studies";
@@ -272,6 +274,11 @@ export default async function IndustryDetail({ params }: { params: Promise<Param
           </div>
         </section>
       )}
+
+      <AnsweringLinks
+        pages={answeringPagesForIndustry(industry.slug)}
+        heading="How the phone is answered, call by call"
+      />
 
       <RelatedPosts heading="Guides on calls and follow-up" items={relatedPosts(["calls", "crm"])} className="pt-0 md:pt-0" />
 

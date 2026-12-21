@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const w = getWedge(slug);
   if (!w) return pageMetadata({ title: "Not found", description: "", path: "/wedges" });
   return pageMetadata({
-    title: w.name,
+    title: w.seoTitle ?? w.name,
     description: w.seoDescription ?? w.pitch,
     path: `/wedges/${w.slug}`,
   });

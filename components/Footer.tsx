@@ -77,6 +77,7 @@ export function Footer() {
                     {i.name}
                   </FooterLink>
                 ))}
+                <FooterLink href="/answering-service">Answering Services</FooterLink>
               </FooterColumn>
 
               <FooterColumn title="Company">
