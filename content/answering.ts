@@ -615,6 +615,105 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["book-more-jobs-after-hours-missed-calls", "stop-every-simultaneous-missed-call-answering", "ai-receptionist-or-ai-agent"],
   },
   {
+    slug: "real-estate",
+    name: "Real Estate Answering Service",
+    seoTitle: "Real Estate Answering Service for Agents & Teams",
+    seoDescription:
+      "A real estate answering service that picks up sign calls and buyer inquiries 24/7, qualifies each caller, and books showings and listing appointments.",
+    h1: "Real estate answering service that turns sign calls into showings",
+    lead: "Buyers call about a listing while you are at another showing, at dinner, or asleep. An AI receptionist answers in your name, asks the right questions, and puts the appointment on your calendar.",
+    intro: [
+      "Real estate calls arrive at the worst times. A buyer sees your sign on a Saturday, a seller wonders what their home is worth on a Tuesday night, and a cooperating agent needs an answer about an offer while you are in a closing. If the phone goes to voicemail, the buyer calls the next number on the next sign.",
+      "A real estate answering service has to do more than take a message. Our AI receptionist answers from the listing details you give it, asks your qualifying questions, such as timeline, financing, and whether the caller already works with an agent, and books a showing or a listing appointment. Calls that need you now, such as an offer deadline or a problem with a deal under contract, reach you right away. Teams use it as an AI receptionist for real estate across every agent's listings.",
+    ],
+    calls: [
+      {
+        call: "Sign call or online inquiry about a listing",
+        ai: "Answers from the listing details you provide, asks timeline, financing, and whether they have an agent, and offers showing times",
+        team: "A booked showing in the listing agent's calendar, with the caller's answers attached",
+      },
+      {
+        call: "Homeowner asking what their home is worth",
+        ai: "Takes the address, timeline, and reason for selling, without guessing at a price",
+        team: "A listing appointment, or a callback request if you prefer to qualify sellers yourself",
+      },
+      {
+        call: "Buyer who wants to start looking",
+        ai: "Asks the areas, budget range, timeline, and whether they are pre-approved",
+        team: "A buyer consultation on the calendar and a new contact in your CRM with the source noted",
+      },
+      {
+        call: "Agent calling about an offer, a showing, or a deadline",
+        ai: "Takes the property, the agent's details, and the deadline, and flags it as urgent",
+        team: "An immediate text or call to the listing agent",
+      },
+      {
+        call: "Client under contract with an inspection, appraisal, or closing question",
+        ai: "Takes the details and passes them to their agent or transaction coordinator",
+        team: "A message from a known client, marked so it is answered first",
+      },
+    ],
+    setup: [
+      {
+        title: "Give it your listings",
+        detail: "Address, price, beds and baths, status, and showing instructions for each active listing. It answers only from what you provide, so keeping status current stops it booking a home that is already under contract.",
+      },
+      {
+        title: "Decide who gets each lead",
+        detail: "By listing agent, by area, in rotation, or to an inside sales agent first. Leads can also go to whoever is on duty that evening or weekend.",
+      },
+      {
+        title: "Write your qualifying questions",
+        detail: "Timeline, financing, and current representation are common. Asking whether a caller already works with an agent early avoids awkward follow-up later.",
+      },
+      {
+        title: "Connect it to your CRM and follow-up",
+        detail: "Each caller is saved with the source, such as a sign call or a portal inquiry, so your follow-up starts the same day instead of when someone gets to the voicemail.",
+      },
+    ],
+    limitsHeading: "What stays with your agents",
+    limits: [
+      "Pricing opinions and valuations. It books the appointment and leaves the number to the agent who has seen the home.",
+      "Offers, negotiation, and contract questions. Those calls are flagged and sent to a person straight away.",
+      "Anything about the people in a neighborhood or which area suits a buyer. Every caller gets the same facts about a listing and the same booking options, which matters under fair housing rules. Have your broker or counsel review the script.",
+      "Texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live real estate answering service?",
+    compare: [
+      "Live answering services give callers a human voice, and some specialize in real estate. They usually charge per minute or per call, and most take a message and pass it on, so the buyer still waits for a callback before anything is booked.",
+      "The AI receptionist can answer several callers at once, ask the same qualifying questions every time, and book straight into an agent's calendar. It is a weaker fit if most of your calls are from existing clients who expect to reach their own agent. Look at a week of your calls to see how many were new buyers and sellers.",
+    ],
+    proof: {
+      caseStudy: "sabra-home-buyers",
+      heading: "AI seller follow-up at Sabra Home Buyers",
+      detail: "Sabra Home Buyers needed outbound follow-up rather than an answering service, but the work is closely related: an AI specialist in GoHighLevel qualifies each seller on timeline, condition, motivation, and price, then books the appointment in real time.",
+    },
+    faqs: [
+      {
+        q: "How much does a real estate answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or qualifying callers and booking showings. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it work with our real estate CRM?",
+        a: "Often, but it depends on what your CRM allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, new leads and call summaries can be sent by email or text.",
+      },
+      {
+        q: "Can it answer questions about our listings?",
+        a: "Yes, from the details you give it: price, size, status, showing instructions, and anything else you choose to share. If a caller asks something it does not know, it says so and books a callback instead of guessing.",
+      },
+      {
+        q: "Is it for solo agents or teams?",
+        a: "Both. A solo agent might use it for evenings and weekends only. A team can answer every listing in each agent's name and route leads by agent, area, or rotation.",
+      },
+      {
+        q: "Is it the same as hiring an inside sales agent?",
+        a: "It covers part of the job: an instant answer, the qualifying questions, and the appointment. Our real estate follow-up service covers the rest, which is texting and calling old leads again until they are ready.",
+      },
+    ],
+    industry: "real-estate",
+    posts: ["five-minute-rule-lead-to-human", "capture-every-lead-centralize-crm-channels", "book-more-jobs-after-hours-missed-calls"],
+  },
+  {
     slug: "auto-repair",
     name: "Auto Repair Answering Service",
     seoTitle: "Auto Repair Answering Service for Busy Shops",
