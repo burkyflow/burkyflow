@@ -6,6 +6,7 @@ export type Wedge = {
   slug: string;
   letter: "A" | "B" | "C" | "D";
   name: string;
+  seoTitle?: string; // search title; the name is the visible heading
   shortName: string;
   // Card image for the "Top offers" grid. Paste a URL (or /images/... path) here.
   // Optional offer artwork.
@@ -26,6 +27,7 @@ export const wedges: Wedge[] = [
     slug: "database-reactivation",
     letter: "A",
     name: "Unlock the list you already paid for",
+    seoTitle: "Win-Back Campaigns for Past Customers",
     shortName: "Database Reactivation",
     image: "/images/card1.webp",
     tagline: "Text past customers and old leads, and let AI voice book the ones who reply.",
@@ -69,6 +71,7 @@ export const wedges: Wedge[] = [
     slug: "paid-acquisition-no-leak",
     letter: "B",
     name: "Paid ads that don't leak at the booking step",
+    seoTitle: "Paid Ads Lead Follow-Up and Booking",
     shortName: "Ads + AI Voice Pilot",
     image: "/images/card2.webp",
     tagline: "Facebook and Instagram ads, an AI voice that answers every lead, and a booking page, run by one team.",
@@ -113,6 +116,7 @@ export const wedges: Wedge[] = [
     slug: "outbound-engine",
     letter: "C",
     name: "Outbound that feels personal, not automated",
+    seoTitle: "Done-for-You B2B Outbound Sales System",
     shortName: "Done-for-You B2B Outbound",
     image: "/images/card3.webp",
     tagline: "We build a researched prospect list, reach out by email and text, qualify replies with AI voice, and book the meeting.",
@@ -155,6 +159,7 @@ export const wedges: Wedge[] = [
     slug: "always-on-voice",
     letter: "D",
     name: "Don't lose the calls you already paid Google for",
+    seoTitle: "Call Answering for Google Ads Leads",
     shortName: "24/7 AI Voice Coverage",
     image: "/images/card4.webp",
     tagline: "An AI receptionist on your main line that answers missed and after-hours calls from Google ads, search, and referrals.",

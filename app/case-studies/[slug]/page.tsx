@@ -56,11 +56,14 @@ export default async function CaseStudyDetail({ params }: { params: Promise<Para
           {
             "@context": "https://schema.org",
             "@type": "Article",
+            "@id": `${site.url}/case-studies/${cs.slug}#article`,
             headline: cs.headline,
             description: cs.summary,
-            author: { "@type": "Organization", name: site.legalName, url: site.url },
-            publisher: { "@type": "Organization", name: site.legalName, url: site.url },
+            author: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: `${site.url}/about` },
+            publisher: { "@id": `${site.url}/#organization` },
             url: `${site.url}/case-studies/${cs.slug}`,
+            mainEntityOfPage: { "@type": "WebPage", "@id": `${site.url}/case-studies/${cs.slug}` },
+            inLanguage: "en-US",
           },
         ]}
       />

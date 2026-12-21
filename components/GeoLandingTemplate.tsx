@@ -8,6 +8,7 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { Reveal } from "@/components/Reveal";
 import type { City, Niche, Offer, GeoFaq } from "@/content/geo";
 import { industryForNiche } from "@/content/industries";
+import { getAnsweringPage } from "@/content/answering";
 import { getService } from "@/content/services";
 
 export type GeoLandingTemplateProps = {
@@ -34,6 +35,7 @@ export function GeoLandingTemplate({
 }: GeoLandingTemplateProps) {
   const h1 = `AI automation for ${niche.name} businesses in ${city.name}`;
   const parentIndustry = industryForNiche(niche.slug);
+  const answering = getAnsweringPage(niche.slug); // same slug for hvac, plumbing, dental
   const relatedServices = GEO_SERVICE_SLUGS.map((s) => getService(s)).filter(
     (s): s is NonNullable<ReturnType<typeof getService>> => Boolean(s)
   );
@@ -169,6 +171,15 @@ export function GeoLandingTemplate({
                 <ArrowRight className="size-4 text-brand" />
               </Link>
             ))}
+            {answering && (
+              <Link
+                href={`/answering-service/${answering.slug}`}
+                className="inline-flex items-center gap-2 rounded-2xl bg-white px-4 py-2 text-sm font-medium shadow-soft ring-1 ring-border/60 transition-colors hover:text-brand"
+              >
+                {answering.name}
+                <ArrowRight className="size-4 text-brand" />
+              </Link>
+            )}
             {parentIndustry && (
               <Link
                 href={`/industries/${parentIndustry.slug}`}

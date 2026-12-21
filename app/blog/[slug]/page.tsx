@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
-import { BlogCard, postTopic, topicService } from "@/components/BlogCard";
+import { BlogCard, postTopic, topicService, topicSecondService } from "@/components/BlogCard";
 import { photoShare, photoSrc } from "@/content/photos";
 import { cn } from "@/lib/utils";
 import { posts, getPost } from "@/content/blog";
@@ -103,9 +103,13 @@ export default async function BlogPost({ params }: { params: Promise<Params> }) 
             </section>
           )}
           <p className="mt-12 border-t border-border/60 pt-6 text-base text-muted-foreground">
-            Related service:{" "}
+            Related services:{" "}
             <Link href={topicService[theme.key].href} className="font-semibold text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand">
               {topicService[theme.key].name}
+            </Link>{" "}
+            and{" "}
+            <Link href={topicSecondService[theme.key].href} className="font-semibold text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand">
+              {topicSecondService[theme.key].name}
             </Link>
           </p>
         </div>

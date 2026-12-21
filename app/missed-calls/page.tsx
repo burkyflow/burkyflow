@@ -16,6 +16,8 @@ import { Reveal } from "@/components/Reveal";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { caseStudies } from "@/content/case-studies";
+import { AnsweringLinks } from "@/components/AnsweringLinks";
+import { answeringPages } from "@/content/answering";
 import { industries } from "@/content/industries";
 import { posts } from "@/content/blog";
 import { getService } from "@/content/services";
@@ -55,9 +57,14 @@ const proofStudies = caseStudies
   .filter((study) => study.relatedServices.some((slug) => coreServiceSlugs.includes(slug as (typeof coreServiceSlugs)[number])))
   .slice(0, 4);
 
-const readingList = posts.filter((post) =>
-  ["missed-calls-are-lost-revenue", "your-crm-is-a-revenue-list"].includes(post.slug)
-);
+const readingList = [
+  "missed-calls-are-lost-revenue",
+  "book-more-jobs-after-hours-missed-calls",
+  "stop-every-simultaneous-missed-call-answering",
+  "automated-lead-triage-n8n-voice-ai",
+]
+  .map((slug) => posts.find((post) => post.slug === slug))
+  .filter((post): post is (typeof posts)[number] => Boolean(post));
 
 const faqs = [
   {
@@ -69,6 +76,11 @@ const faqs = [
     q: "What systems are involved?",
     a:
       "Four connected services: an AI Receptionist, Database Reactivation, CRM and Lead Systems, and Workflow Automation.",
+  },
+  {
+    q: "Is a missed call text back service enough on its own?",
+    a:
+      "It helps, but it only starts working after the call is missed. An AI receptionist answers the call in the first place, and the text back catches anyone who still slips through. You can start with either one and add the other later.",
   },
   {
     q: "Does this replace my front desk?",
@@ -303,8 +315,8 @@ export default function MissedCallsPage() {
             <p>
               <span className="font-semibold text-foreground">Missed call text back</span> is the simplest piece and
               the fastest to switch on. Any caller who reaches voicemail gets a text within seconds: who you are,
-              that you saw the call, and a link or a reply option to book. Most callers who were about to dial the
-              next business reply instead.
+              that you saw the call, and a link or a reply option to book. It gives a caller who was about to dial the
+              next business a reason to reply instead.
             </p>
             <p>
               The AI receptionist removes most missed calls in the first place, the text-back catches the rest, and
@@ -464,7 +476,7 @@ export default function MissedCallsPage() {
               The thinking behind missed-call recovery
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Want the reasoning before you book a call? Start with these two articles.
+              Want the reasoning before you book a call? Start with these articles.
             </p>
           </div>
 
@@ -496,6 +508,8 @@ export default function MissedCallsPage() {
           </div>
         </div>
       </section>
+
+      <AnsweringLinks pages={answeringPages} heading="Answering services by trade" className="pt-0 md:pt-0" />
 
       <section id="faq" className="section bg-surface">
         <div className="container-page">

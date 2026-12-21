@@ -1,4 +1,4 @@
-# BurkyFlow â€” Full Content Index for AI Crawlers
+# BurkyFlow: Full Content Index for AI Crawlers
 
 > AI automation agency for service businesses. We turn missed calls and dormant leads into booked revenue with AI voice, reactivation, CRM, and workflow systems we build and run for you.
 
@@ -70,7 +70,36 @@ Why it matters: A pile of disconnected tools is fragile; one owned system is rel
  - Healthcare and Practices (dental, medspa): https://www.burkyflow.com/industries/healthcare
  - Real Estate Teams: https://www.burkyflow.com/industries/real-estate
  - Automotive and Repair: https://www.burkyflow.com/industries/automotive
- - Professional Firms (law, staffing): https://www.burkyflow.com/industries/professional-firms
+ - Auto Finance and Lending: https://www.burkyflow.com/industries/auto-finance
+ - Staffing and Recruiting: https://www.burkyflow.com/industries/staffing
+ - Professional Firms (law and professional services): https://www.burkyflow.com/industries/professional-firms
+
+## Answering services by industry
+Each page lists the calls that trade gets, what the AI Receptionist does with each, and what stays with staff.
+ - HVAC Answering Service (no-heat triage, on-call paging, tune-up booking): https://www.burkyflow.com/answering-service/hvac
+ - Plumbing Answering Service (burst pipes, address capture, dispatch): https://www.burkyflow.com/answering-service/plumbing
+ - Dental Answering Service (new-patient and hygiene booking, urgent pain calls): https://www.burkyflow.com/answering-service/dental
+ - Medical Office Answering Service (emergency rules, refills, referrals, scheduling): https://www.burkyflow.com/answering-service/medical-office
+ - Law Firm Answering Service (after-hours intake, deadlines, consultations): https://www.burkyflow.com/answering-service/law-firm
+ - Property Management Answering Service (maintenance emergencies, requests, showings): https://www.burkyflow.com/answering-service/property-management
+
+## Case studies
+
+ - Gordon Construction Consultancy: https://www.burkyflow.com/case-studies/gordon-construction
+ - HELM Recruiting Agency: https://www.burkyflow.com/case-studies/helm-recruiting
+ - ARIK Services: https://www.burkyflow.com/case-studies/arik-services
+ - EZ Cribs: https://www.burkyflow.com/case-studies/ez-cribs
+ - Troy Plumbing: https://www.burkyflow.com/case-studies/troy-plumbing
+ - Specialized Neurology Practice: https://www.burkyflow.com/case-studies/specialized-neurology-practice
+ - Sabra Home Buyers: https://www.burkyflow.com/case-studies/sabra-home-buyers
+ - ITS Landscape Design: https://www.burkyflow.com/case-studies/its-landscape-design
+ - Auto finance company: https://www.burkyflow.com/case-studies/auto-finance-company
+
+## Guides
+
+ - Missed call recovery: https://www.burkyflow.com/missed-calls
+ - Blog: https://www.burkyflow.com/blog
+ - Blog feed: https://www.burkyflow.com/blog/feed.xml
 
 ## Geo landing pages (organic)
 
@@ -80,6 +109,7 @@ Examples:
  - https://www.burkyflow.com/ai-automation/plumbing/san-antonio
  - https://www.burkyflow.com/ai-automation/real-estate/charleston
  - https://www.burkyflow.com/ai-automation/dental/greenville
+ - https://www.burkyflow.com/ai-automation/roofing/houston
 
 ## Machine-readable resources
  - Capabilities: https://www.burkyflow.com/mcp.json

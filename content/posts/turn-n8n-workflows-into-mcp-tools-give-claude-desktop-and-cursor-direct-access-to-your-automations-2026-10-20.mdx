@@ -6,7 +6,7 @@ description: "Use n8n's MCP Server Trigger to expose workflows as tools Claude D
 keywords: ["n8n MCP Server Trigger", "Model Context Protocol n8n", "Claude Desktop automation", "Cursor MCP integration", "n8n AI tools", "expose n8n workflow as API", "no-code MCP server"]
 tags: ["n8n", "MCP", "Claude Desktop", "Cursor", "AI Automation", "No-Code"]
 slug: "n8n-mcp-server-trigger-claude-cursor"
-category: "AI Automation"
+category: "AI Agents & n8n"
 faqs:
   - question: "How do I expose an n8n workflow as a tool for Claude Desktop or Cursor?"
     answer: "Add the MCP Server Trigger node to the workflow, define the tool name, description, and input schema, configure Bearer authentication, and copy the generated endpoint into the client's configuration. No custom server or new infrastructure is needed."
@@ -87,6 +87,8 @@ A few mistakes show up repeatedly when teams first expose workflows as MCP tools
 - **Skipping input validation.** AI-generated inputs can be malformed or unexpected in ways human-triggered inputs rarely are. Validate before your workflow logic runs.
 
 Before connecting any workflow, ask: *if this misfires when called by an AI agent, what's the blast radius?* If the answer involves customer data, financial transactions, or irreversible actions, add guardrails before you add the MCP trigger.
+
+Not sure which workflows are worth exposing first? Mapping them is the first step of our [workflow automation service](/services/workflow-automation).
 
 ## Key Takeaways
 

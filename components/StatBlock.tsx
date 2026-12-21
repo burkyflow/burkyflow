@@ -18,15 +18,14 @@ export function StatBlock({
       )}
       <dl className="grid grid-cols-1 gap-10 sm:grid-cols-3">
         {stats.map((stat, i) => (
-          <Reveal key={stat.label} delay={i * 0.08}>
-            <div className="text-center">
-              <dt className="text-4xl font-semibold text-brand sm:text-5xl font-heading">
-                {stat.value}
-              </dt>
-              <dd className="mt-2 text-sm font-medium text-muted-foreground">
-                {stat.label}
-              </dd>
-            </div>
+          // dt and dd must sit directly inside the wrapper: a dl allows one div level, not two.
+          <Reveal key={stat.label} delay={i * 0.08} className="text-center">
+            <dt className="text-4xl font-semibold text-brand sm:text-5xl font-heading">
+              {stat.value}
+            </dt>
+            <dd className="mt-2 text-sm font-medium text-muted-foreground">
+              {stat.label}
+            </dd>
           </Reveal>
         ))}
       </dl>

@@ -25,7 +25,7 @@ export default function ServicesIndex() {
       <PageHeader
         eyebrow="Services"
         title={<>Systems that capture demand <span className="text-gradient-brand">and book it</span></>}
-        lead="Each service stands alone or works as one connected system we build and run for you."
+        lead="Business automation services that each stand alone or work as one connected system we build and run for you."
       />
 
       {/* Top 4 offers, surfaced first */}

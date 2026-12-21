@@ -13,9 +13,8 @@ export function BranchPage({ branch }: { branch: Branch }) {
   const url = `${site.url}/services/${branch.slug}`;
   const allFaqs = [
     ...branch.faqs,
-    ...branch.offers.flatMap((o) =>
-      o.faqs.map((f) => ({ q: `${o.name}: ${f.q}`, a: f.a }))
-    ),
+    // Same wording as the visible questions, so the markup matches the page.
+    ...branch.offers.flatMap((o) => o.faqs),
   ];
   const crumbs = [
     { name: "Home", path: "/" },

@@ -6,7 +6,7 @@ description: "Self-correcting AI data extraction in n8n: validate the model's JS
 keywords: [n8n, AI data extraction, self-correcting AI, LLM validation, automation, JSON schema, workflow automation, LLM hallucinations]
 tags: [n8n, Artificial Intelligence, Automation, Data Engineering, Workflow Optimization]
 slug: self-correcting-ai-data-extraction-n8n
-category: Automation Strategy
+category: "AI Agents & n8n"
 faqs:
   - question: "How do I make an n8n workflow fix bad AI output automatically?"
     answer: "Define a strict JSON schema for the LLM, add a Code or If node that validates the output for required fields, types, and valid syntax, and route failures back to the model with the specific error so it returns a corrected version. That loop replaces manual review."
@@ -54,6 +54,8 @@ While self-correction loops increase API token usage, they significantly decreas
 *   **Add a Dead Letter Queue.** Build a "Dead Letter Queue" in n8n. Any data that fails the self-correction loop after three tries should be sent here for human review, ensuring no data is ever lost while keeping the main pipeline moving.
 
 **Decision Question:** *Are you prioritizing the low cost of a single API call over the high cost of executive time spent fixing data errors?*
+
+Validation and retries are what separate a demo from something you can rely on. We build both into every project in our [workflow automation service](/services/workflow-automation).
 
 ## Summary of Key Takeaways
 

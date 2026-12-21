@@ -120,6 +120,16 @@ export const topicService: Record<TopicKey, { href: string; name: string }> = {
   automation: { href: "/services/workflow-automation", name: "Workflow Automation" },
 };
 
+// A second service that fits the topic, linked beside the first at the end of every post.
+export const topicSecondService: Record<TopicKey, { href: string; name: string }> = {
+  ai: { href: "/services/done-for-you", name: "Done For You Service Model" },
+  calls: { href: "/services/crm-lead-systems", name: "CRM and Lead Systems" },
+  crm: { href: "/services/crm-lead-systems", name: "CRM and Lead Systems" },
+  search: { href: "/services/done-for-you", name: "Done For You Service Model" },
+  auto: { href: "/services/database-reactivation", name: "Database Reactivation" },
+  automation: { href: "/services/done-for-you", name: "Done For You Service Model" },
+};
+
 // Newest posts on the given topics, in topic order; optionally topped up with other posts.
 export function relatedPosts(topics: TopicKey[], { limit = 3, fill = false, exclude }: { limit?: number; fill?: boolean; exclude?: string } = {}) {
   const pool = posts.filter((p) => p.slug !== exclude);

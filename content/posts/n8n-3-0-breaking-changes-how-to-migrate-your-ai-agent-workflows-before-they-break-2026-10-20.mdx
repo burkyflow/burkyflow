@@ -2,6 +2,7 @@
 title: "n8n 3.0 Breaking Changes: Migrate AI Agent Workflows Before They Break"
 seoTitle: "n8n 3.0 Breaking Changes: AI Agent Migration"
 date: "2026-04-18"
+updated: "2026-12-21"
 description: "n8n 3.0 removes the legacy AI Agent node and four execution modes. Learn exactly what breaks, how to migrate to Agent v3, and how to test workflows first."
 keywords:
   - "n8n 3.0"
@@ -17,7 +18,7 @@ tags:
   - "DevOps"
   - "Migration Guide"
 slug: "n8n-3-0-breaking-changes-ai-agent-migration"
-category: "Automation & DevOps"
+category: "AI Agents & n8n"
 faqs:
   - question: "What breaks in n8n 3.0 for AI agent workflows?"
     answer: "n8n 3.0 removes the legacy AI Agent node with no compatibility layer, and deprecates the ReAct, Plan and Execute, SQL, and legacy Conversational execution modes. Workflows that still reference them either fail silently or throw execution errors after the upgrade."
@@ -66,7 +67,7 @@ Before touching the upgrade button, run a structured audit across your environme
 
 Moving to the current Agent architecture (what n8n documentation refers to as the Tools Agent, the de facto "Agent v3" standard) isn't a simple node swap. Several operational details change:
 
-- **Node configuration requirements**: Inputs for tools, chat, and memory are now distinct connection points rather than bundled settings. Workflows built on older agent types often need these inputs rewired manually. Several users on the n8n community forum have reported that upgraded nodes lose expected tool/chat/memory inputs if the underlying workflow wasn't rebuilt from scratch.
+- **Node configuration requirements**: Inputs for tools, chat, and memory are now distinct connection points rather than bundled settings. Workflows built on older agent types often need these inputs rewired manually. After upgrading, confirm that each node still shows its tool, chat, and memory inputs, and rebuild the node if any are missing.
 - **Execution mode mapping**: ReAct and Plan and Execute agents map to Tools Agent, but the reasoning loop behaves differently, so expect to re-test prompt behavior, not just node compatibility.
 - **Memory handling**: Older workflows using implicit memory settings need explicit memory sub-nodes (Simple Memory, Redis, or similar) attached directly to the agent.
 - **Credential and API call behavior**: Model binding is now more explicit. Credentials tied to specific model providers may need re-authentication after migration, especially if your workflow spans multiple LLM providers.
@@ -99,6 +100,8 @@ Set a hard deadline tied to n8n's version support lifecycle, not internal conven
 Assign ownership per workflow, not per team. "The automation team owns migration" sounds reasonable but creates diffusion of responsibility: nobody is accountable for any single workflow's cutover. Naming one owner per workflow, even if it's the same person across several, keeps accountability specific and traceable.
 
 ---
+
+If your business depends on these workflows and nobody owns the upgrade, our [done-for-you service](/services/done-for-you) covers maintenance as well as the build.
 
 ## Summary
 

@@ -10,6 +10,9 @@ import { FAQAccordion } from "@/components/FAQAccordion";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { Reveal } from "@/components/Reveal";
 import { JsonLd } from "@/components/JsonLd";
+import { AnsweringLinks } from "@/components/AnsweringLinks";
+import { answeringPages } from "@/content/answering";
+import { posts } from "@/content/blog";
 import { services, getService } from "@/content/services";
 import { getIndustry } from "@/content/industries";
 import { caseStudiesForService } from "@/content/case-studies";
@@ -35,6 +38,21 @@ const packagesFor: Record<string, string> = {
   "workflow-automation": "/services/automation-infrastructure#business-process-automation",
   "answer-engine-optimization": "/services/automation-infrastructure#aeo-geo",
   "done-for-you": "/services/automation-infrastructure#managed-services",
+};
+
+// Chosen guides that a service page always links to, so older posts do not drop off
+// as new ones publish. Services without a list show the newest posts on their topics.
+const serviceGuides: Record<string, string[]> = {
+  "ai-voice-receptionist": [
+    "how-much-does-an-ai-receptionist-cost",
+    "ai-receptionist-vs-answering-service",
+    "ai-answering-service-for-small-business",
+    "ai-receptionist-or-ai-agent",
+    "missed-calls-are-lost-revenue",
+    "book-more-jobs-after-hours-missed-calls",
+    "stop-every-simultaneous-missed-call-answering",
+    "automated-lead-triage-n8n-voice-ai",
+  ],
 };
 
 // Blog topics that fit each service, most relevant first.
@@ -69,6 +87,9 @@ export default async function ServiceDetail({ params }: { params: Promise<Params
     .filter((i): i is NonNullable<typeof i> => Boolean(i));
   const relatedCases = caseStudiesForService(service.slug);
   const others = services.filter((s) => s.slug !== service.slug);
+  const guides = (serviceGuides[service.slug] ?? [])
+    .map((s) => posts.find((p) => p.slug === s))
+    .filter((p): p is (typeof posts)[number] => Boolean(p));
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Services", path: "/services" },
@@ -128,7 +149,7 @@ export default async function ServiceDetail({ params }: { params: Promise<Params
       <section className="section bg-surface">
         <div className="container-page">
           <div className="mx-auto max-w-3xl space-y-5 text-lg leading-relaxed text-muted-foreground">
-            {service.intro.map((p, i) => (
+            {service.intro.slice(1).map((p, i) => (
               <p key={i}>{p}</p>
             ))}
           </div>
@@ -217,10 +238,14 @@ export default async function ServiceDetail({ params }: { params: Promise<Params
         </section>
       )}
 
+      {service.slug === "ai-voice-receptionist" && (
+        <AnsweringLinks pages={answeringPages} heading="See how it answers calls in your trade" className="bg-surface" />
+      )}
+
       <RelatedPosts
-        heading={`Guides on ${service.name.toLowerCase()}`}
-        items={relatedPosts(serviceTopics[service.slug] ?? [], { fill: true })}
-        className={relatedCases.length > 0 ? "pt-0 md:pt-0" : undefined}
+        heading={`Guides on ${service.name.toLowerCase().replace(/^ai /, "AI ")}`}
+        items={guides.length > 0 ? guides : relatedPosts(serviceTopics[service.slug] ?? [], { fill: true })}
+        className={relatedCases.length > 0 && guides.length === 0 ? "pt-0 md:pt-0" : undefined}
       />
 
       {/* FAQ */}

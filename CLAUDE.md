@@ -28,6 +28,7 @@ Marketing site for BurkyFlow (burkyflow.com). Next.js 16 App Router, React 18, T
 
 - `content/services.ts`: the six services. `seoTitle` / `seoDescription` override the search title and description.
 - `content/industries.ts`: industries. `seoTitle` and optional `trades` (per-trade sections, used by Home Services).
+- `content/answering.ts`: the answering service pages by trade (`/answering-service/<trade>`). Each targets "<trade> answering service", so do not write a blog post on the same phrase.
 - `content/case-studies.ts`: `seoTitle`, `seoDescription`, `h1` overrides. The car finance case study (`auto-finance-company`) is anonymized at the client's request: never add the client's name, city, or lender names back. `case-study.txt` is the raw source and is also scrubbed.
 - `content/catalogue.ts`: service packages (tiers, scope, timelines) and bundles. Bundle `components` must be exact tier names from the packages, so the bundle page can show each package's scope and timeline. Industry bundles mirror the Industries list.
 - `content/photos.ts`: Unsplash cover photos per service, industry, post, and blog topic pool. Photos are picked with Claude in Chrome (this environment cannot load images); add the bare `https://images.unsplash.com/photo-...` address.
@@ -45,7 +46,7 @@ Marketing site for BurkyFlow (burkyflow.com). Next.js 16 App Router, React 18, T
 
 ## Sitemap and SEO plumbing
 
-- `/sitemap.xml` is an index of section sitemaps built in `lib/sitemaps.ts` (`/sitemaps/pages.xml`, `services`, `industries`, `case-studies`, `blog`, `bundles`, `locations`).
+- `/sitemap.xml` is an index of section sitemaps built in `lib/sitemaps.ts` (`/sitemaps/pages.xml`, `services`, `industries`, `answering-services`, `case-studies`, `blog`, `bundles`, `locations`).
 - Last-modified dates come from `content/lastmod.json`, written by `scripts/lastmod.mjs` from git history. `npm run lastmod` refreshes it; `prebuild` also runs it but keeps the committed file when git history is shallow (Vercel). Commit the refreshed file with each release.
 - `/lp/*` pages are paid landing pages, `noindex`, and intentionally not in the sitemap.
 - Security headers (Referrer-Policy, X-Content-Type-Options, X-Frame-Options, Permissions-Policy, report-only CSP) are set in `next.config.mjs`. Do not make the CSP enforcing without listing GTM, the Meta Pixel, the Stape gateway (`cpg.burkyflow.com`), and the booking widget host.

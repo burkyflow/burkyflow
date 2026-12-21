@@ -2,6 +2,7 @@
 title: "AI receptionist vs. answering service: how to choose"
 seoTitle: "AI Receptionist vs Answering Service"
 slug: "ai-receptionist-vs-answering-service"
+category: "Missed Calls"
 metaDescription: "AI receptionist vs answering service: what each handles well, where each falls short, how pricing works, and when using both makes sense."
 date: "2026-11-01"
 updated: "2026-11-22"
@@ -68,6 +69,8 @@ To compare them fairly, do not compare the monthly bills alone. Compare the cost
 
 A service that only takes messages may cost less each month but book fewer jobs, because some callers move on before anyone returns the call.
 
+Our guide to [what an AI receptionist costs](/blog/how-much-does-an-ai-receptionist-cost) lists the factors that move the price, and [how an AI answering service works](/blog/ai-answering-service-for-small-business) covers what happens behind the scenes.
+
 ## AI receptionist vs. live receptionist
 
 A live receptionist on your payroll is the best option for one thing: judgment in the room. For the phone, the comparison looks different:
@@ -87,6 +90,8 @@ Live transfer is the feature that makes the "AI or human" question less stark. T
 ## Using both
 
 Many businesses do not need to pick one. A common setup is to let the AI receptionist answer every call, book routine jobs, and answer common questions, then transfer anything that needs a person to your team or to a live service. You decide the transfer rules, such as emergencies, complaints, or calls from existing customers.
+
+The right mix depends on your trade. We have written out the call types and handoff rules for [HVAC](/answering-service/hvac), [plumbing](/answering-service/plumbing), [dental](/answering-service/dental), [medical offices](/answering-service/medical-office), [law firms](/answering-service/law-firm), and [property management](/answering-service/property-management).
 
 ## Questions to ask before you choose
 

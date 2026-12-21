@@ -17,8 +17,9 @@ export const site = {
     id: "XNHhxZCCI6H7FjRjAlSl_1784909823286",
     script: "https://api.burkyflow.com/js/form_embed.js",
   },
-  // Google Tag Manager container.
-  gtmId: "GTM-TBPZZQBN",
+  // Google Tag Manager container. It carries Google Analytics (property
+  // "BurkyFlow Website", measurement ID G-J8D657QEG8), so do not add gtag.js too.
+  gtmId: "GTM-56P35MDT",
   // Meta (Facebook) Pixel - for ad attribution & retargeting on the funnels.
   metaPixelId: "2518081575289161",
   // Meta Test Events code. ⚠️ Only for testing - routes real PageViews into

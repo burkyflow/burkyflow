@@ -51,6 +51,8 @@ Put all three options on the same scale, cost per booked job:
 
 Divide each option's monthly cost by the jobs it actually books, including the after-hours and overflow calls the first two options miss, and the comparison usually settles itself.
 
+For the differences beyond price, see [AI receptionist vs. answering service](/blog/ai-receptionist-vs-answering-service) and [how an AI answering service works](/blog/ai-answering-service-for-small-business). If you want the calls your own trade gets, start with our [answering service pages](/answering-service).
+
 ## Questions that get you an accurate quote
 
 Bring these answers to any pricing conversation:

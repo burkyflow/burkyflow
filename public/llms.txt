@@ -17,11 +17,35 @@ BurkyFlow serves clients remotely across the United States, with focus metros in
  - [Healthcare and Practices](https://www.burkyflow.com/industries/healthcare)
  - [Real Estate Teams](https://www.burkyflow.com/industries/real-estate)
  - [Automotive and Repair](https://www.burkyflow.com/industries/automotive)
+ - [Auto Finance and Lending](https://www.burkyflow.com/industries/auto-finance)
+ - [Staffing and Recruiting](https://www.burkyflow.com/industries/staffing)
  - [Professional Firms](https://www.burkyflow.com/industries/professional-firms)
+
+## Answering services by industry
+ - [All answering services](https://www.burkyflow.com/answering-service)
+ - [HVAC Answering Service](https://www.burkyflow.com/answering-service/hvac): No-heat triage, on-call paging, tune-up booking.
+ - [Plumbing Answering Service](https://www.burkyflow.com/answering-service/plumbing): Burst pipes, address capture, dispatch.
+ - [Dental Answering Service](https://www.burkyflow.com/answering-service/dental): New-patient and hygiene booking, urgent pain calls.
+ - [Medical Office Answering Service](https://www.burkyflow.com/answering-service/medical-office): Emergency rules, refills, referrals, scheduling.
+ - [Law Firm Answering Service](https://www.burkyflow.com/answering-service/law-firm): After-hours intake, deadlines, consultations.
+ - [Property Management Answering Service](https://www.burkyflow.com/answering-service/property-management): Maintenance emergencies, requests, showings.
+
+## Case studies
+ - [Gordon Construction Consultancy](https://www.burkyflow.com/case-studies/gordon-construction)
+ - [HELM Recruiting Agency](https://www.burkyflow.com/case-studies/helm-recruiting)
+ - [ARIK Services](https://www.burkyflow.com/case-studies/arik-services)
+ - [EZ Cribs](https://www.burkyflow.com/case-studies/ez-cribs)
+ - [Troy Plumbing](https://www.burkyflow.com/case-studies/troy-plumbing)
+ - [Specialized Neurology Practice](https://www.burkyflow.com/case-studies/specialized-neurology-practice)
+ - [Sabra Home Buyers](https://www.burkyflow.com/case-studies/sabra-home-buyers)
+ - [ITS Landscape Design](https://www.burkyflow.com/case-studies/its-landscape-design)
+ - [Auto finance company](https://www.burkyflow.com/case-studies/auto-finance-company)
 
 ## Key pages
  - [Home](https://www.burkyflow.com/)
  - [About](https://www.burkyflow.com/about)
+ - [Missed call recovery](https://www.burkyflow.com/missed-calls)
+ - [Service bundles](https://www.burkyflow.com/bundles)
  - [Blog](https://www.burkyflow.com/blog)
  - [Contact](https://www.burkyflow.com/contact)
 
