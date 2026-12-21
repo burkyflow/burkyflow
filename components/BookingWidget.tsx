@@ -1,5 +1,6 @@
 import Script from "next/script";
 import { site } from "@/lib/site";
+import { BookingTracker } from "@/components/BookingTracker";
 
 // GoHighLevel booking widget. `form_embed.js` resizes the iframe to fit the
 // content when it fires, its inline height then wins over the classes below.
@@ -18,6 +19,7 @@ export function BookingWidget({ className = "" }: { className?: string }) {
         className={`h-[1180px] w-full sm:h-[940px] border-0 ${className}`}
       />
       <Script src={site.booking.script} strategy="afterInteractive" />
+      <BookingTracker />
     </>
   );
 }
