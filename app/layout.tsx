@@ -6,6 +6,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ChromeGate } from "@/components/ChromeGate";
 import { JsonLd } from "@/components/JsonLd";
+import { ContactClickTracker } from "@/components/ContactClickTracker";
 import { organizationLd, websiteLd } from "@/lib/seo";
 import { site } from "@/lib/site";
 
@@ -66,6 +67,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
 
         <JsonLd data={[organizationLd(), websiteLd()]} />
+        <ContactClickTracker />
         <ChromeGate navbar={<Navbar />} footer={<Footer />}>
           {children}
         </ChromeGate>
