@@ -24,13 +24,17 @@ BurkyFlow serves clients remotely across the United States, with focus metros in
 ## Answering services by industry
  - [All answering services](https://www.burkyflow.com/answering-service)
  - [HVAC Answering Service](https://www.burkyflow.com/answering-service/hvac): No-heat triage, on-call paging, tune-up booking.
+ - [Electrician Answering Service](https://www.burkyflow.com/answering-service/electrician): Hazard calls, service calls, panel and EV charger estimates.
  - [Plumbing Answering Service](https://www.burkyflow.com/answering-service/plumbing): Burst pipes, address capture, dispatch.
+ - [Contractor Answering Service](https://www.burkyflow.com/answering-service/contractor): Estimate requests, active jobs, subcontractors and suppliers.
  - [Auto Repair Answering Service](https://www.burkyflow.com/answering-service/auto-repair): Vehicle intake, drop-off booking, towing rule.
  - [Dental Answering Service](https://www.burkyflow.com/answering-service/dental): New-patient and hygiene booking, urgent pain calls.
  - [Medical Office Answering Service](https://www.burkyflow.com/answering-service/medical-office): Emergency rules, refills, referrals, scheduling.
+ - [Veterinary Answering Service](https://www.burkyflow.com/answering-service/veterinary): Clinic emergency rules, new clients, vaccines, refill requests.
  - [Law Firm Answering Service](https://www.burkyflow.com/answering-service/law-firm): After-hours intake, deadlines, consultations.
+ - [Insurance Agency Answering Service](https://www.burkyflow.com/answering-service/insurance-agency): Quote intake, claims calls, policy service requests.
  - [Property Management Answering Service](https://www.burkyflow.com/answering-service/property-management): Maintenance emergencies, requests, showings.
-- [Real Estate Answering Service](https://www.burkyflow.com/answering-service/real-estate): Sign calls, buyer and seller qualifying, showing and listing appointments.
+ - [Real Estate Answering Service](https://www.burkyflow.com/answering-service/real-estate): Sign calls, buyer and seller qualifying, showing and listing appointments.
 
 ## Case studies
  - [Gordon Construction Consultancy](https://www.burkyflow.com/case-studies/gordon-construction)

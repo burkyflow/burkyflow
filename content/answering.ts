@@ -806,7 +806,7 @@ export const answeringPages: AnsweringPage[] = [
   {
     slug: "insurance-agency",
     name: "Insurance Agency Answering Service",
-    seoTitle: "Insurance Agency Answering Service, After Hours",
+    seoTitle: "Insurance Agency Answering Service for Agents",
     seoDescription:
       "An insurance agency answering service that gathers quote details, books licensed agents, gives claims callers the carrier's line, and logs service requests.",
     h1: "Insurance agency answering service that sends every call to the right desk",
