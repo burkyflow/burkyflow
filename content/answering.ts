@@ -228,6 +228,105 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["missed-calls-are-lost-revenue", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
   },
   {
+    slug: "contractor",
+    name: "Contractor Answering Service",
+    seoTitle: "24/7 Contractor Answering Service for Estimates",
+    seoDescription:
+      "A contractor answering service that picks up while you are on the job site, asks about the project scope and timeline, and books the estimate visit for you.",
+    h1: "Contractor answering service that books the estimate while you are on site",
+    lead: "Homeowners call about a remodel while you are on a ladder, in a crawl space, or meeting another client. An AI receptionist answers, asks about the project, and puts the estimate on your calendar.",
+    intro: [
+      "Most contractors run the business from a phone that lives in a work truck. The person who answers it is often the same person running the saw, so calls go to voicemail during the hours homeowners are most likely to ring. Someone planning a kitchen or an addition usually calls several companies, and the one that calls back first tends to get the site visit.",
+      "An answering service for contractors has a different job from one for emergency trades. Most calls are not urgent, but each one is worth a lot, and the caller mixes in new estimate requests, clients in the middle of a project, subcontractors, suppliers, and inspectors. Our AI receptionist sorts those callers, asks your qualifying questions about scope, budget, and timing, books estimates by your rules, and sends the rest to the right person with a clear note.",
+    ],
+    calls: [
+      {
+        call: "New estimate request for a remodel, addition, roof, or other project",
+        ai: "Asks the type of project, the address, the rough scope, the timeline, and whether they have plans or photos, then offers estimate times",
+        team: "A booked site visit with the project details attached, so you arrive knowing what to look at",
+      },
+      {
+        call: "Client in the middle of a project with a question or concern",
+        ai: "Recognizes the caller when your records allow it, takes the question, and flags anything about schedule, access, or a problem on site",
+        team: "A message from a known client, marked so the project lead answers it first",
+      },
+      {
+        call: "Subcontractor, supplier, or delivery driver",
+        ai: "Takes the job name, what they need, and any deadline, such as a delivery window or a crew arriving tomorrow",
+        team: "A note routed to whoever runs that job instead of a general voicemail",
+      },
+      {
+        call: "Homeowner with a warranty or punch-list item on a finished job",
+        ai: "Takes the address, what they are seeing, and when they are home, then books a return visit if your rules allow",
+        team: "A callback or scheduled visit, logged against the original job",
+      },
+      {
+        call: "Storm, water, or other damage after hours",
+        ai: "Asks whether anyone is in danger and tells the caller to contact 911 or the utility first if there is a gas, electrical, or structural hazard, then takes the details",
+        team: "An alert to the person on call, with the address and what the caller reported",
+      },
+    ],
+    setup: [
+      {
+        title: "Describe the work you take on",
+        detail: "Project types, minimum job size, and service area. Callers asking for work you do not do, or outside the area you cover, hear that on the call instead of after you have driven out.",
+      },
+      {
+        title: "Write your qualifying questions",
+        detail: "Scope, rough budget, timeline, and whether the caller owns the property are common. You decide which answers book an estimate and which get a callback first.",
+      },
+      {
+        title: "Block out estimate times",
+        detail: "Most contractors keep set windows for site visits so they do not break up a working day. The receptionist only offers those windows, by area if you like.",
+      },
+      {
+        title: "Name who gets each kind of call",
+        detail: "New leads to you or your estimator, active jobs to the project lead, suppliers and subs to whoever runs the schedule, and after-hours damage calls to the person on call.",
+      },
+    ],
+    limitsHeading: "What stays with you and your crew",
+    limits: [
+      "Pricing and bids. It does not quote a project nobody has seen. It can state a fixed estimate fee or trip charge if you give it one.",
+      "Change orders, scope disputes, and payment problems. Those calls are flagged and passed to a person with the summary attached.",
+      "Safety calls. A caller reporting a gas smell, exposed wiring, or a structure that may fail is told to call 911 or the utility first, and the call is flagged to you.",
+      "Texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live contractor answering service?",
+    compare: [
+      "A live answering service gives callers a person on the line, and it is much better than a full voicemail box. Most operators work from a script and take a message, though, so you still return the call to learn what the project is before anything is booked.",
+      "The AI receptionist asks the same project questions on every call, sorts new leads from active clients and suppliers, and books estimates into the windows you set. It is a weaker fit if most of your calls come from long-standing clients who expect to reach you personally. Look at a week of your calls to see how many were new projects.",
+    ],
+    proof: {
+      caseStudy: "gordon-construction",
+      heading: "Structured intake at Gordon Construction Consultancy",
+      detail: "Gordon's inspection requests arrived as phone calls and messy emails with missing addresses. We replaced that with structured intake in GoHighLevel, one funnel for new inspection leads and one for urgent post-inspection repairs, and an AI agent that turns inspection reports into proposals in minutes instead of days.",
+    },
+    faqs: [
+      {
+        q: "How much does a contractor answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or qualifying callers and booking estimates. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Will it work with our CRM or field software?",
+        a: "Often, but it depends on what your software allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, bookings can go to a shared calendar and call summaries to text or email.",
+      },
+      {
+        q: "Will it give callers a price for their project?",
+        a: "No. It does not quote prices it was not given. It can state a fixed estimate fee or trip charge you approve, and for everything else it explains that you price the work after seeing it and books the visit.",
+      },
+      {
+        q: "Can it tell a new lead from a client on an active job?",
+        a: "Yes. It asks whether the caller is working with you already, and it can check your records if they are connected. Active clients, subcontractors, and suppliers are routed differently from new estimate requests.",
+      },
+      {
+        q: "Can we use it only when we are on site or after hours?",
+        a: "Yes. Common starting points are calls you have not answered after a few rings, evenings, and weekends. Your number stays the same, and you can widen the coverage once you have heard how it handles your calls.",
+      },
+    ],
+    industry: "home-services",
+    posts: ["estimate-follow-up-crm-unanswered-quotes", "capture-every-lead-centralize-crm-channels", "book-more-jobs-after-hours-missed-calls"],
+  },
+  {
     slug: "dental",
     name: "Dental Answering Service",
     seoTitle: "Dental Answering Service That Books Patients",
