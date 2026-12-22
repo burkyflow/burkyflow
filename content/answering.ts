@@ -617,6 +617,100 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["automated-lead-triage-n8n-voice-ai", "ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business"],
   },
   {
+    slug: "veterinary",
+    name: "Veterinary Answering Service",
+    seoTitle: "Veterinary Answering Service for Vet Clinics",
+    seoDescription:
+      "A veterinary answering service that books new clients and vaccine visits, sends refill requests to your team, and follows your emergency rules after hours.",
+    h1: "Veterinary answering service that follows your emergency rules",
+    lead: "Pet owners call about vaccines, refills, boarding, and a dog that just ate something it should not have, all on the same line. An AI receptionist books the routine calls and gives the urgent ones your clinic's instruction straight away.",
+    intro: [
+      "A vet clinic's phone mixes the routine and the frightening. One caller wants to book a puppy's vaccines, the next has a cat that will not settle after surgery, and the next says their dog got into the chocolate. At lunch, during surgeries, and after closing, many of those calls go to voicemail, and a worried owner will not wait for a call back.",
+      "A veterinary answering service has to tell those calls apart without pretending to be a vet. Ours does not triage. Your veterinarians write the emergency rules, and when a caller's words match them, the AI receptionist gives your chosen instruction, such as the address and number of the emergency hospital you refer to, and alerts your on-call vet if you have one. Everything else, from new-client exams to boarding stays, is booked or routed the way your team would handle it. That is what an answering service for veterinarians should do: answer every call and leave the medicine to the medical team.",
+    ],
+    calls: [
+      {
+        call: "Possible emergency, such as a toxin or medication ingestion, trouble breathing, a pet hit by a car, or a swollen belly with retching",
+        ai: "Stops the normal call and gives your written instruction, such as the emergency hospital's address and number, without judging how serious it is",
+        team: "An immediate alert to the on-call vet, if your clinic uses one, with the owner's words and contact details",
+      },
+      {
+        call: "New client, or a new puppy or kitten",
+        ai: "Takes the owner's details and the pet's species, breed, and age, then books a new-client exam or vaccine visit in the right slot",
+        team: "A booked appointment with the pet's details collected, plus a request for previous records if you want one",
+      },
+      {
+        call: "Prescription or prescription diet refill",
+        ai: "Collects the pet's name, the medication or food, and how the owner wants to pick it up, then explains your usual turnaround. It never approves a refill",
+        team: "A refill request in the queue your team already checks",
+      },
+      {
+        call: "Existing client with a post-surgery or lab-result question",
+        ai: "Takes the question in the owner's words and says when to expect a call back, without commenting on the pet's condition",
+        team: "A message to the treating vet or technician, marked so post-surgery calls are seen first",
+      },
+      {
+        call: "Boarding, grooming, or a question about prices",
+        ai: "Books boarding or grooming if you offer them, and quotes only the prices you have provided, such as a standard exam fee",
+        team: "A booked stay or groom, or a callback request for any price that depends on an exam",
+      },
+    ],
+    setup: [
+      {
+        title: "Write the emergency rules with your veterinarians",
+        detail: "Your vets choose the words and situations that trigger the emergency instruction, and what that instruction is: come in now during open hours, or the after-hours emergency hospital's address and number. The receptionist applies the list and does not improvise.",
+      },
+      {
+        title: "Map appointment types to the schedule",
+        detail: "Wellness exams, vaccine visits, sick visits, and surgery drop-offs need different lengths and sometimes different doctors. The receptionist only offers slots that fit, and new clients get the longer visit you set.",
+      },
+      {
+        title: "Route by reason",
+        detail: "Refills, post-surgery questions, lab results, boarding, and billing go to the people who handle them, so nobody sorts one long voicemail list in the morning.",
+      },
+      {
+        title: "Agree what it may say and who sees what",
+        detail: "Give it your hours, services, boarding vaccine requirements, and any prices you are happy to share. If a caller asks something outside that list, it books a callback instead of guessing. Client and patient details are handled carefully, and access to call records is set up with your clinic.",
+      },
+    ],
+    limitsHeading: "What stays with your veterinary team",
+    limits: [
+      "Medical advice and triage. The receptionist does not decide whether a pet needs to be seen, whether something it ate is dangerous, or what to give at home. It applies your written rules and nothing else.",
+      "Refills and prescriptions. Requests go to your team for approval, and the receptionist never approves, changes, or promises one.",
+      "Emergencies. They follow the rules your clinic writes, and the caller gets your instruction at once instead of being kept on the line with the AI. If you use an on-call vet, they are alerted at the same time.",
+      "Texting owners afterward, such as reminders and recall messages, without their consent. Follow-up texts should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live veterinary answering service?",
+    compare: [
+      "Live answering services give pet owners a human voice, and some specialize in veterinary calls. They usually charge per minute or per call, and most take a message, so the owner of a new puppy still waits for a callback before anything is booked. If your clinic wants clinically trained people talking owners through urgent situations at night, a staffed veterinary triage line may be the better choice, and we will say so if your call log points that way.",
+      "An AI receptionist fits best when most calls are routine: appointments, vaccines, refills, boarding, and directions. It answers at once, applies the same emergency rule on every call, and leaves a written record. Lunch, surgery hours, and evenings are a low-risk place to start, with the daytime phone left to your front desk. The two can also work together, with AI on the main line and a clinical service behind it.",
+    ],
+    faqs: [
+      {
+        q: "How much does a veterinary answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as answering only or answering, booking, and refill intake. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it work with our practice management software?",
+        a: "It depends on the software and what it allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, bookings and call summaries can be sent to your team by email or text.",
+      },
+      {
+        q: "How does it handle a pet emergency?",
+        a: "Your veterinarians write the emergency rules: the situations, such as a toxin ingestion, trouble breathing, or a pet hit by a car, and the instruction for each. When a caller's words match, the receptionist stops the normal call, gives that instruction, such as the emergency hospital's address and number, and alerts your on-call vet if you use one. It does not keep the owner on the line asking questions.",
+      },
+      {
+        q: "Does it give medical advice?",
+        a: "No. It does not suggest treatments, say whether something is safe for a pet, or decide whether a visit can wait. Medical questions go to your team as messages, and anything on your emergency list gets your emergency instruction.",
+      },
+      {
+        q: "Do vet clinics use answering services?",
+        a: "Yes, mostly for evenings, weekends, lunch, and surgery hours when the front desk is busy. The difference between services is what happens on the call: some take a message for the morning, while others, like ours, book the appointment or send the request to the right person during the call.",
+      },
+    ],
+    industry: "healthcare",
+    posts: ["ai-receptionist-vs-answering-service", "book-more-jobs-after-hours-missed-calls", "how-much-does-an-ai-receptionist-cost"],
+  },
+  {
     slug: "law-firm",
     name: "Law Firm Answering Service",
     seoTitle: "Law Firm Answering Service for New Client Calls",
