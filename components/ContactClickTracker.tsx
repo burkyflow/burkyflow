@@ -1,10 +1,11 @@
 "use client";
 
 import { useEffect } from "react";
+import { trackEvent } from "@/lib/analytics";
 
-// Sends "phone_click" and "email_click" to the dataLayer when a visitor taps a
-// tel: or mailto: link anywhere on the site, so Google Tag Manager can pass
-// them to Google Analytics. Only the link type and the page are sent, never
+// Sends "phone_click" and "email_click" to Google Analytics (see
+// lib/analytics.ts) when a visitor taps a tel: or mailto: link anywhere on the
+// site. Only the link type and the page are sent, never
 // the number or address itself.
 export function ContactClickTracker() {
   useEffect(() => {
@@ -18,8 +19,7 @@ export function ContactClickTracker() {
           ? "email_click"
           : null;
       if (!event) return;
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event, link_page: window.location.pathname });
+      trackEvent(event, { link_page: window.location.pathname });
     };
 
     document.addEventListener("click", onClick, { capture: true });
