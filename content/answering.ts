@@ -130,6 +130,100 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["stop-every-simultaneous-missed-call-answering", "book-more-jobs-after-hours-missed-calls", "ai-receptionist-vs-answering-service"],
   },
   {
+    slug: "electrician",
+    name: "Electrician Answering Service",
+    seoTitle: "Electrician Answering Service That Books Jobs",
+    seoDescription:
+      "An electrician answering service that picks up 24/7, flags burning smells and sparking panels as urgent, and books service calls and upgrade estimates.",
+    h1: "Electrician answering service that books the work and flags the hazards",
+    lead: "Your electricians are in an attic, behind a panel, or on a job site when the phone rings. An AI receptionist answers, works out whether the call is a hazard, a service call, or a quote, and handles each one by your rules.",
+    intro: [
+      "Electrical calls cover a wide range. One caller has half the house dark, another smells something burning behind an outlet, a third wants a quote for an EV charger, and a builder needs to know when you can do rough-in before the inspection. They all ring the same number, often while the person who would answer it is holding a meter.",
+      "An electrician answering service has to tell those calls apart quickly. Our AI receptionist asks what is happening, gives hazard calls a safety instruction and an urgent alert, books service calls and estimates against your calendar, and passes builders and existing customers to the right person. It is an answering service for electricians that finishes the call instead of leaving a message for someone to return.",
+    ],
+    calls: [
+      {
+        call: "Power out in part or all of the home",
+        ai: "Asks whether the neighbors also lost power, so a utility outage goes to the utility, then takes the address and which rooms are out",
+        team: "A booked service call, or a page to the on-call electrician if your rule treats it as urgent",
+      },
+      {
+        call: "Burning smell, sparking outlet, or a hot or buzzing panel",
+        ai: "Tells the caller to call 911 if there is smoke, fire, or sparking, or the utility for a downed line, and gives no repair instructions",
+        team: "An immediate alert to the on-call electrician with the address and what the caller described",
+      },
+      {
+        call: "Dead outlet, flickering lights, a breaker that keeps tripping, or a new fixture",
+        ai: "Collects the rooms affected, the symptoms, and the age of the home, then offers the next open slot",
+        team: "A booked visit with notes, plus the full list of small jobs the customer wants done on the same trip",
+      },
+      {
+        call: "Panel upgrade, EV charger, generator, or remodel wiring",
+        ai: "Asks about the home, the current panel, the project, and the timing, then books the estimate",
+        team: "A qualified estimate appointment in your pipeline",
+      },
+      {
+        call: "Builder, general contractor, or customer with a job in progress",
+        ai: "Takes the job address, the stage of work, any inspection date, and the contact on site",
+        team: "A message to your project lead or office, marked so it is answered ahead of new inquiries",
+      },
+    ],
+    setup: [
+      {
+        title: "Define what counts as a hazard",
+        detail: "Smoke, sparking, a burning smell, and a hot panel are common triggers. You set the list, and every call that matches gets the 911 or utility instruction and an urgent alert, day or night.",
+      },
+      {
+        title: "Write the after-hours rule",
+        detail: "Decide which calls wake the on-call electrician, such as a whole home without power while the street has it, and which get a morning slot, such as a single dead outlet. If the first person does not respond, the alert moves to the next name on your list.",
+      },
+      {
+        title: "Keep service calls and project estimates apart",
+        detail: "Service calls go into short slots on your board. Panel upgrades, EV chargers, and generators book as estimate visits with whoever quotes them, so a large project is not squeezed into a quick repair slot.",
+      },
+      {
+        title: "Route contractor and customer calls",
+        detail: "Builders, general contractors, and customers with open jobs go to the project lead or the office with the job address attached. Forward after-hours calls, overflow, or every call. Your number stays the same.",
+      },
+    ],
+    limitsHeading: "What stays with your electricians",
+    limits: [
+      "Troubleshooting and repair advice. It does not walk anyone through resetting equipment, replacing a device, or opening a cover. It records the symptoms and books an electrician.",
+      "Prices and quotes. It can state fixed charges you approve, such as a service call fee. Panel upgrades, EV chargers, and other projects are quoted by your electrician.",
+      "Deciding whether something is safe. A caller who reports smoke, sparking, a burning smell, or a downed line is told to call 911 or the utility, and your on-call electrician gets an urgent alert.",
+      "Texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live electrician answering service?",
+    compare: [
+      "A live answering service puts a person on the line, which some homeowners prefer when something smells like it is burning. Most operators work from a general script and take a message, so your electrician still calls back to learn whether it is a dead outlet or a panel upgrade, and contractor calls land in the same pile as everything else.",
+      "An AI receptionist asks the same electrical questions on every call, can answer several callers at once, and books service calls and estimates into your calendar while the caller is still on the line. It needs clear hazard rules and a person on call behind it. If most of your work comes from a few builders who already have your cell number, it matters less, so look at a week of your calls to see how many came from new homeowners.",
+    ],
+    faqs: [
+      {
+        q: "How much does an electrician answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or booking service calls and estimates and updating your records. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Will it work with our field service software?",
+        a: "Often, but it depends on what your software allows. Tell us which system you run and we will confirm what is possible before you commit. If it cannot be connected directly, bookings can go to a shared calendar and call summaries to text or email.",
+      },
+      {
+        q: "What does it do with a call about sparks or a burning smell?",
+        a: "It tells the caller to call 911 if there is smoke, fire, or sparking, or the utility for a downed line, and it gives no repair instructions. Then it sends an urgent alert to your on-call electrician with the address and what the caller described. When a caller is unsure, the call is treated as urgent.",
+      },
+      {
+        q: "Can it give prices over the phone?",
+        a: "Only the ones you give it, such as a service call fee or an after-hours charge. Panel upgrades, EV chargers, generators, and remodel work get an estimate appointment, so your electrician can quote after seeing the job.",
+      },
+      {
+        q: "Can it take calls from builders and general contractors?",
+        a: "Yes, with their own questions: the job address, the stage of work, the inspection date, and who is on site. Those calls go to whoever schedules your project work, not into the residential service queue.",
+      },
+    ],
+    industry: "home-services",
+    posts: ["automated-lead-triage-n8n-voice-ai", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
+  },
+  {
     slug: "plumbing",
     name: "Plumbing Answering Service",
     seoTitle: "24/7 Plumbing Answering Service With Booking",
