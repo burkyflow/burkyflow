@@ -77,11 +77,15 @@ Why it matters: A pile of disconnected tools is fragile; one owned system is rel
 ## Answering services by industry
 Each page lists the calls that trade gets, what the AI Receptionist does with each, and what stays with staff.
  - HVAC Answering Service (no-heat triage, on-call paging, tune-up booking): https://www.burkyflow.com/answering-service/hvac
+ - Electrician Answering Service (hazard calls, service calls, panel and EV charger estimates): https://www.burkyflow.com/answering-service/electrician
  - Plumbing Answering Service (burst pipes, address capture, dispatch): https://www.burkyflow.com/answering-service/plumbing
+ - Contractor Answering Service (estimate requests, active jobs, subcontractors and suppliers): https://www.burkyflow.com/answering-service/contractor
  - Auto Repair Answering Service (vehicle intake, drop-off booking, towing rule): https://www.burkyflow.com/answering-service/auto-repair
  - Dental Answering Service (new-patient and hygiene booking, urgent pain calls): https://www.burkyflow.com/answering-service/dental
  - Medical Office Answering Service (emergency rules, refills, referrals, scheduling): https://www.burkyflow.com/answering-service/medical-office
+ - Veterinary Answering Service (clinic emergency rules, new clients, vaccines, refill requests): https://www.burkyflow.com/answering-service/veterinary
  - Law Firm Answering Service (after-hours intake, deadlines, consultations): https://www.burkyflow.com/answering-service/law-firm
+ - Insurance Agency Answering Service (quote intake, claims calls, policy service requests): https://www.burkyflow.com/answering-service/insurance-agency
  - Property Management Answering Service (maintenance emergencies, requests, showings): https://www.burkyflow.com/answering-service/property-management
  - Real Estate Answering Service (sign calls, buyer and seller qualifying, showing and listing appointments): https://www.burkyflow.com/answering-service/real-estate
 

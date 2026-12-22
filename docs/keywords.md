@@ -142,6 +142,12 @@ Volumes and difficulty from OpenSEO; page one checked the same day. Google shows
 | plumber, plumbing answering service | 590 | 0 | `/answering-service/plumbing`. Done. |
 | automotive answering service | 210 | 19 | `/answering-service/auto-repair`. Done Dec 22. OpenSEO has no volume for "auto repair answering service", but Search Console shows demand (see below). |
 | real estate answering service | 880 | 0 | `/answering-service/real-estate` (added Dec 22, 2026). |
+| contractor answering service / answering service for contractors | 390 | 5 | `/answering-service/contractor` (added Dec 22, 2026). Remodelers, builders, estimates; HVAC and plumbing keep their own pages. |
+| insurance agency answering service / insurance answering service | 260 / 140 | 0 / 0 | `/answering-service/insurance-agency` (added Dec 22, 2026). |
+| veterinary answering service / answering service for veterinarians | 110 / 90 | 0 / 0 | `/answering-service/veterinary` (added Dec 22, 2026). |
+| electrician answering service | 110 | 0 | `/answering-service/electrician` (added Dec 22, 2026). |
+| funeral home answering service | 260 | 0 | Not used yet: page one is specialist live services. |
+| roofing / chiropractic / salon / pest control answering service | 70 / 50 / 50 / 40 | 0 | Low volume; candidates for later pages. |
 | ai receptionist for dental office / for medical office | 480 / 210 | 0 / 15 | `/industries/healthcare` title and H1. Done. |
 | ai receptionist for real estate | 170 | 0 | Real Estate answering page body. |
 | ai automation services | 720 | 0 | Not used yet. |

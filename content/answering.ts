@@ -130,6 +130,100 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["stop-every-simultaneous-missed-call-answering", "book-more-jobs-after-hours-missed-calls", "ai-receptionist-vs-answering-service"],
   },
   {
+    slug: "electrician",
+    name: "Electrician Answering Service",
+    seoTitle: "Electrician Answering Service That Books Jobs",
+    seoDescription:
+      "An electrician answering service that picks up 24/7, flags burning smells and sparking panels as urgent, and books service calls and upgrade estimates.",
+    h1: "Electrician answering service that books the work and flags the hazards",
+    lead: "Your electricians are in an attic, behind a panel, or on a job site when the phone rings. An AI receptionist answers, works out whether the call is a hazard, a service call, or a quote, and handles each one by your rules.",
+    intro: [
+      "Electrical calls cover a wide range. One caller has half the house dark, another smells something burning behind an outlet, a third wants a quote for an EV charger, and a builder needs to know when you can do rough-in before the inspection. They all ring the same number, often while the person who would answer it is holding a meter.",
+      "An electrician answering service has to tell those calls apart quickly. Our AI receptionist asks what is happening, gives hazard calls a safety instruction and an urgent alert, books service calls and estimates against your calendar, and passes builders and existing customers to the right person. It is an answering service for electricians that finishes the call instead of leaving a message for someone to return.",
+    ],
+    calls: [
+      {
+        call: "Power out in part or all of the home",
+        ai: "Asks whether the neighbors also lost power, so a utility outage goes to the utility, then takes the address and which rooms are out",
+        team: "A booked service call, or a page to the on-call electrician if your rule treats it as urgent",
+      },
+      {
+        call: "Burning smell, sparking outlet, or a hot or buzzing panel",
+        ai: "Tells the caller to call 911 if there is smoke, fire, or sparking, or the utility for a downed line, and gives no repair instructions",
+        team: "An immediate alert to the on-call electrician with the address and what the caller described",
+      },
+      {
+        call: "Dead outlet, flickering lights, a breaker that keeps tripping, or a new fixture",
+        ai: "Collects the rooms affected, the symptoms, and the age of the home, then offers the next open slot",
+        team: "A booked visit with notes, plus the full list of small jobs the customer wants done on the same trip",
+      },
+      {
+        call: "Panel upgrade, EV charger, generator, or remodel wiring",
+        ai: "Asks about the home, the current panel, the project, and the timing, then books the estimate",
+        team: "A qualified estimate appointment in your pipeline",
+      },
+      {
+        call: "Builder, general contractor, or customer with a job in progress",
+        ai: "Takes the job address, the stage of work, any inspection date, and the contact on site",
+        team: "A message to your project lead or office, marked so it is answered ahead of new inquiries",
+      },
+    ],
+    setup: [
+      {
+        title: "Define what counts as a hazard",
+        detail: "Smoke, sparking, a burning smell, and a hot panel are common triggers. You set the list, and every call that matches gets the 911 or utility instruction and an urgent alert, day or night.",
+      },
+      {
+        title: "Write the after-hours rule",
+        detail: "Decide which calls wake the on-call electrician, such as a whole home without power while the street has it, and which get a morning slot, such as a single dead outlet. If the first person does not respond, the alert moves to the next name on your list.",
+      },
+      {
+        title: "Keep service calls and project estimates apart",
+        detail: "Service calls go into short slots on your board. Panel upgrades, EV chargers, and generators book as estimate visits with whoever quotes them, so a large project is not squeezed into a quick repair slot.",
+      },
+      {
+        title: "Route contractor and customer calls",
+        detail: "Builders, general contractors, and customers with open jobs go to the project lead or the office with the job address attached. Forward after-hours calls, overflow, or every call. Your number stays the same.",
+      },
+    ],
+    limitsHeading: "What stays with your electricians",
+    limits: [
+      "Troubleshooting and repair advice. It does not walk anyone through resetting equipment, replacing a device, or opening a cover. It records the symptoms and books an electrician.",
+      "Prices and quotes. It can state fixed charges you approve, such as a service call fee. Panel upgrades, EV chargers, and other projects are quoted by your electrician.",
+      "Deciding whether something is safe. A caller who reports smoke, sparking, a burning smell, or a downed line is told to call 911 or the utility, and your on-call electrician gets an urgent alert.",
+      "Texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live electrician answering service?",
+    compare: [
+      "A live answering service puts a person on the line, which some homeowners prefer when something smells like it is burning. Most operators work from a general script and take a message, so your electrician still calls back to learn whether it is a dead outlet or a panel upgrade, and contractor calls land in the same pile as everything else.",
+      "An AI receptionist asks the same electrical questions on every call, can answer several callers at once, and books service calls and estimates into your calendar while the caller is still on the line. It needs clear hazard rules and a person on call behind it. If most of your work comes from a few builders who already have your cell number, it matters less, so look at a week of your calls to see how many came from new homeowners.",
+    ],
+    faqs: [
+      {
+        q: "How much does an electrician answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or booking service calls and estimates and updating your records. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Will it work with our field service software?",
+        a: "Often, but it depends on what your software allows. Tell us which system you run and we will confirm what is possible before you commit. If it cannot be connected directly, bookings can go to a shared calendar and call summaries to text or email.",
+      },
+      {
+        q: "What does it do with a call about sparks or a burning smell?",
+        a: "It tells the caller to call 911 if there is smoke, fire, or sparking, or the utility for a downed line, and it gives no repair instructions. Then it sends an urgent alert to your on-call electrician with the address and what the caller described. When a caller is unsure, the call is treated as urgent.",
+      },
+      {
+        q: "Can it give prices over the phone?",
+        a: "Only the ones you give it, such as a service call fee or an after-hours charge. Panel upgrades, EV chargers, generators, and remodel work get an estimate appointment, so your electrician can quote after seeing the job.",
+      },
+      {
+        q: "Can it take calls from builders and general contractors?",
+        a: "Yes, with their own questions: the job address, the stage of work, the inspection date, and who is on site. Those calls go to whoever schedules your project work, not into the residential service queue.",
+      },
+    ],
+    industry: "home-services",
+    posts: ["automated-lead-triage-n8n-voice-ai", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
+  },
+  {
     slug: "plumbing",
     name: "Plumbing Answering Service",
     seoTitle: "24/7 Plumbing Answering Service With Booking",
@@ -226,6 +320,105 @@ export const answeringPages: AnsweringPage[] = [
     ],
     industry: "home-services",
     posts: ["missed-calls-are-lost-revenue", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
+  },
+  {
+    slug: "contractor",
+    name: "Contractor Answering Service",
+    seoTitle: "24/7 Contractor Answering Service for Estimates",
+    seoDescription:
+      "A contractor answering service that picks up while you are on the job site, asks about the project scope and timeline, and books the estimate visit for you.",
+    h1: "Contractor answering service that books the estimate while you are on site",
+    lead: "Homeowners call about a remodel while you are on a ladder, in a crawl space, or meeting another client. An AI receptionist answers, asks about the project, and puts the estimate on your calendar.",
+    intro: [
+      "Most contractors run the business from a phone that lives in a work truck. The person who answers it is often the same person running the saw, so calls go to voicemail during the hours homeowners are most likely to ring. Someone planning a kitchen or an addition usually calls several companies, and the one that calls back first tends to get the site visit.",
+      "An answering service for contractors has a different job from one for emergency trades. Most calls are not urgent, but each one is worth a lot, and the caller mixes in new estimate requests, clients in the middle of a project, subcontractors, suppliers, and inspectors. Our AI receptionist sorts those callers, asks your qualifying questions about scope, budget, and timing, books estimates by your rules, and sends the rest to the right person with a clear note.",
+    ],
+    calls: [
+      {
+        call: "New estimate request for a remodel, addition, roof, or other project",
+        ai: "Asks the type of project, the address, the rough scope, the timeline, and whether they have plans or photos, then offers estimate times",
+        team: "A booked site visit with the project details attached, so you arrive knowing what to look at",
+      },
+      {
+        call: "Client in the middle of a project with a question or concern",
+        ai: "Recognizes the caller when your records allow it, takes the question, and flags anything about schedule, access, or a problem on site",
+        team: "A message from a known client, marked so the project lead answers it first",
+      },
+      {
+        call: "Subcontractor, supplier, or delivery driver",
+        ai: "Takes the job name, what they need, and any deadline, such as a delivery window or a crew arriving tomorrow",
+        team: "A note routed to whoever runs that job instead of a general voicemail",
+      },
+      {
+        call: "Homeowner with a warranty or punch-list item on a finished job",
+        ai: "Takes the address, what they are seeing, and when they are home, then books a return visit if your rules allow",
+        team: "A callback or scheduled visit, logged against the original job",
+      },
+      {
+        call: "Storm, water, or other damage after hours",
+        ai: "Asks whether anyone is in danger and tells the caller to contact 911 or the utility first if there is a gas, electrical, or structural hazard, then takes the details",
+        team: "An alert to the person on call, with the address and what the caller reported",
+      },
+    ],
+    setup: [
+      {
+        title: "Describe the work you take on",
+        detail: "Project types, minimum job size, and service area. Callers asking for work you do not do, or outside the area you cover, hear that on the call instead of after you have driven out.",
+      },
+      {
+        title: "Write your qualifying questions",
+        detail: "Scope, rough budget, timeline, and whether the caller owns the property are common. You decide which answers book an estimate and which get a callback first.",
+      },
+      {
+        title: "Block out estimate times",
+        detail: "Most contractors keep set windows for site visits so they do not break up a working day. The receptionist only offers those windows, by area if you like.",
+      },
+      {
+        title: "Name who gets each kind of call",
+        detail: "New leads to you or your estimator, active jobs to the project lead, suppliers and subs to whoever runs the schedule, and after-hours damage calls to the person on call.",
+      },
+    ],
+    limitsHeading: "What stays with you and your crew",
+    limits: [
+      "Pricing and bids. It does not quote a project nobody has seen. It can state a fixed estimate fee or trip charge if you give it one.",
+      "Change orders, scope disputes, and payment problems. Those calls are flagged and passed to a person with the summary attached.",
+      "Safety calls. A caller reporting a gas smell, exposed wiring, or a structure that may fail is told to call 911 or the utility first, and the call is flagged to you.",
+      "Texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live contractor answering service?",
+    compare: [
+      "A live answering service gives callers a person on the line, and it is much better than a full voicemail box. Most operators work from a script and take a message, though, so you still return the call to learn what the project is before anything is booked.",
+      "The AI receptionist asks the same project questions on every call, sorts new leads from active clients and suppliers, and books estimates into the windows you set. It is a weaker fit if most of your calls come from long-standing clients who expect to reach you personally. Look at a week of your calls to see how many were new projects.",
+    ],
+    proof: {
+      caseStudy: "gordon-construction",
+      heading: "Structured intake at Gordon Construction Consultancy",
+      detail: "Gordon's inspection requests arrived as phone calls and messy emails with missing addresses. We replaced that with structured intake in GoHighLevel, one funnel for new inspection leads and one for urgent post-inspection repairs, and an AI agent that turns inspection reports into proposals in minutes instead of days.",
+    },
+    faqs: [
+      {
+        q: "How much does a contractor answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or qualifying callers and booking estimates. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Will it work with our CRM or field software?",
+        a: "Often, but it depends on what your software allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, bookings can go to a shared calendar and call summaries to text or email.",
+      },
+      {
+        q: "Will it give callers a price for their project?",
+        a: "No. It does not quote prices it was not given. It can state a fixed estimate fee or trip charge you approve, and for everything else it explains that you price the work after seeing it and books the visit.",
+      },
+      {
+        q: "Can it tell a new lead from a client on an active job?",
+        a: "Yes. It asks whether the caller is working with you already, and it can check your records if they are connected. Active clients, subcontractors, and suppliers are routed differently from new estimate requests.",
+      },
+      {
+        q: "Can we use it only when we are on site or after hours?",
+        a: "Yes. Common starting points are calls you have not answered after a few rings, evenings, and weekends. Your number stays the same, and you can widen the coverage once you have heard how it handles your calls.",
+      },
+    ],
+    industry: "home-services",
+    posts: ["estimate-follow-up-crm-unanswered-quotes", "capture-every-lead-centralize-crm-channels", "book-more-jobs-after-hours-missed-calls"],
   },
   {
     slug: "dental",
@@ -424,6 +617,100 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["automated-lead-triage-n8n-voice-ai", "ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business"],
   },
   {
+    slug: "veterinary",
+    name: "Veterinary Answering Service",
+    seoTitle: "Veterinary Answering Service for Vet Clinics",
+    seoDescription:
+      "A veterinary answering service that books new clients and vaccine visits, sends refill requests to your team, and follows your emergency rules after hours.",
+    h1: "Veterinary answering service that follows your emergency rules",
+    lead: "Pet owners call about vaccines, refills, boarding, and a dog that just ate something it should not have, all on the same line. An AI receptionist books the routine calls and gives the urgent ones your clinic's instruction straight away.",
+    intro: [
+      "A vet clinic's phone mixes the routine and the frightening. One caller wants to book a puppy's vaccines, the next has a cat that will not settle after surgery, and the next says their dog got into the chocolate. At lunch, during surgeries, and after closing, many of those calls go to voicemail, and a worried owner will not wait for a call back.",
+      "A veterinary answering service has to tell those calls apart without pretending to be a vet. Ours does not triage. Your veterinarians write the emergency rules, and when a caller's words match them, the AI receptionist gives your chosen instruction, such as the address and number of the emergency hospital you refer to, and alerts your on-call vet if you have one. Everything else, from new-client exams to boarding stays, is booked or routed the way your team would handle it. That is what an answering service for veterinarians should do: answer every call and leave the medicine to the medical team.",
+    ],
+    calls: [
+      {
+        call: "Possible emergency, such as a toxin or medication ingestion, trouble breathing, a pet hit by a car, or a swollen belly with retching",
+        ai: "Stops the normal call and gives your written instruction, such as the emergency hospital's address and number, without judging how serious it is",
+        team: "An immediate alert to the on-call vet, if your clinic uses one, with the owner's words and contact details",
+      },
+      {
+        call: "New client, or a new puppy or kitten",
+        ai: "Takes the owner's details and the pet's species, breed, and age, then books a new-client exam or vaccine visit in the right slot",
+        team: "A booked appointment with the pet's details collected, plus a request for previous records if you want one",
+      },
+      {
+        call: "Prescription or prescription diet refill",
+        ai: "Collects the pet's name, the medication or food, and how the owner wants to pick it up, then explains your usual turnaround. It never approves a refill",
+        team: "A refill request in the queue your team already checks",
+      },
+      {
+        call: "Existing client with a post-surgery or lab-result question",
+        ai: "Takes the question in the owner's words and says when to expect a call back, without commenting on the pet's condition",
+        team: "A message to the treating vet or technician, marked so post-surgery calls are seen first",
+      },
+      {
+        call: "Boarding, grooming, or a question about prices",
+        ai: "Books boarding or grooming if you offer them, and quotes only the prices you have provided, such as a standard exam fee",
+        team: "A booked stay or groom, or a callback request for any price that depends on an exam",
+      },
+    ],
+    setup: [
+      {
+        title: "Write the emergency rules with your veterinarians",
+        detail: "Your vets choose the words and situations that trigger the emergency instruction, and what that instruction is: come in now during open hours, or the after-hours emergency hospital's address and number. The receptionist applies the list and does not improvise.",
+      },
+      {
+        title: "Map appointment types to the schedule",
+        detail: "Wellness exams, vaccine visits, sick visits, and surgery drop-offs need different lengths and sometimes different doctors. The receptionist only offers slots that fit, and new clients get the longer visit you set.",
+      },
+      {
+        title: "Route by reason",
+        detail: "Refills, post-surgery questions, lab results, boarding, and billing go to the people who handle them, so nobody sorts one long voicemail list in the morning.",
+      },
+      {
+        title: "Agree what it may say and who sees what",
+        detail: "Give it your hours, services, boarding vaccine requirements, and any prices you are happy to share. If a caller asks something outside that list, it books a callback instead of guessing. Client and patient details are handled carefully, and access to call records is set up with your clinic.",
+      },
+    ],
+    limitsHeading: "What stays with your veterinary team",
+    limits: [
+      "Medical advice and triage. The receptionist does not decide whether a pet needs to be seen, whether something it ate is dangerous, or what to give at home. It applies your written rules and nothing else.",
+      "Refills and prescriptions. Requests go to your team for approval, and the receptionist never approves, changes, or promises one.",
+      "Emergencies. They follow the rules your clinic writes, and the caller gets your instruction at once instead of being kept on the line with the AI. If you use an on-call vet, they are alerted at the same time.",
+      "Texting owners afterward, such as reminders and recall messages, without their consent. Follow-up texts should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live veterinary answering service?",
+    compare: [
+      "Live answering services give pet owners a human voice, and some specialize in veterinary calls. They usually charge per minute or per call, and most take a message, so the owner of a new puppy still waits for a callback before anything is booked. If your clinic wants clinically trained people talking owners through urgent situations at night, a staffed veterinary triage line may be the better choice, and we will say so if your call log points that way.",
+      "An AI receptionist fits best when most calls are routine: appointments, vaccines, refills, boarding, and directions. It answers at once, applies the same emergency rule on every call, and leaves a written record. Lunch, surgery hours, and evenings are a low-risk place to start, with the daytime phone left to your front desk. The two can also work together, with AI on the main line and a clinical service behind it.",
+    ],
+    faqs: [
+      {
+        q: "How much does a veterinary answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as answering only or answering, booking, and refill intake. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it work with our practice management software?",
+        a: "It depends on the software and what it allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, bookings and call summaries can be sent to your team by email or text.",
+      },
+      {
+        q: "How does it handle a pet emergency?",
+        a: "Your veterinarians write the emergency rules: the situations, such as a toxin ingestion, trouble breathing, or a pet hit by a car, and the instruction for each. When a caller's words match, the receptionist stops the normal call, gives that instruction, such as the emergency hospital's address and number, and alerts your on-call vet if you use one. It does not keep the owner on the line asking questions.",
+      },
+      {
+        q: "Does it give medical advice?",
+        a: "No. It does not suggest treatments, say whether something is safe for a pet, or decide whether a visit can wait. Medical questions go to your team as messages, and anything on your emergency list gets your emergency instruction.",
+      },
+      {
+        q: "Do vet clinics use answering services?",
+        a: "Yes, mostly for evenings, weekends, lunch, and surgery hours when the front desk is busy. The difference between services is what happens on the call: some take a message for the morning, while others, like ours, book the appointment or send the request to the right person during the call.",
+      },
+    ],
+    industry: "healthcare",
+    posts: ["ai-receptionist-vs-answering-service", "book-more-jobs-after-hours-missed-calls", "how-much-does-an-ai-receptionist-cost"],
+  },
+  {
     slug: "law-firm",
     name: "Law Firm Answering Service",
     seoTitle: "Law Firm Answering Service for New Client Calls",
@@ -515,6 +802,100 @@ export const answeringPages: AnsweringPage[] = [
     ],
     industry: "professional-firms",
     posts: ["ai-receptionist-vs-answering-service", "ai-receptionist-or-ai-agent", "how-much-does-an-ai-receptionist-cost"],
+  },
+  {
+    slug: "insurance-agency",
+    name: "Insurance Agency Answering Service",
+    seoTitle: "Insurance Agency Answering Service for Agents",
+    seoDescription:
+      "An insurance agency answering service that gathers quote details, books licensed agents, gives claims callers the carrier's line, and logs service requests.",
+    h1: "Insurance agency answering service that sends every call to the right desk",
+    lead: "Insurance callers want very different things: a quote, help after an accident, a new ID card, or to cancel. An AI receptionist finds out which, gathers what your team needs, and passes each call to the right person.",
+    intro: [
+      "An insurance agency answering service handles a mix that most businesses do not. A shopper wants a quote on Saturday morning. A client has just been in an accident and wants to know what to do. Another needs a certificate of insurance before a job starts tomorrow. Each of those calls belongs with a different person, and many arrive after your office has closed.",
+      "A message pad treats them all the same. Our AI receptionist works from a script your agency approves: it gathers the details your quoting needs and books a call with a licensed agent, gives a client with a claim the carrier's 24/7 claims number you provide, and turns policy service requests into tasks for your CSRs. It does not quote, bind, or say whether something is covered. Those decisions stay with your licensed staff.",
+    ],
+    calls: [
+      {
+        call: "Quote request for auto, home, renters, or a small business",
+        ai: "Collects the details your quoting needs, such as drivers, vehicles, property address, current carrier, and renewal date, then books a call with a licensed agent",
+        team: "A booked quote call with the information already gathered, so the agent can prepare before the conversation",
+      },
+      {
+        call: "An accident, a theft, or damage to a home or vehicle",
+        ai: "Checks that everyone is safe and sends anyone hurt to 911 first, gives the carrier's 24/7 claims number you provide, and takes the basic details without saying what is covered",
+        team: "An alert to the client's account manager with the date, what happened, and the carrier",
+      },
+      {
+        call: "ID card, adding a driver or vehicle, or a certificate of insurance",
+        ai: "Takes the policy, the change requested, and any deadline, and explains that a person will confirm the change",
+        team: "A service task for your CSRs, with certificate holder details and due dates filled in",
+      },
+      {
+        call: "Billing or payment question",
+        ai: "Answers only what you have approved and points the caller to your agency's payment process instead of taking card details",
+        team: "A task for the account manager when a client says a payment is late or a policy may lapse",
+      },
+      {
+        call: "Cancellation, a renewal increase, or a request to shop the policy",
+        ai: "Asks the reason and the renewal date, and does not process the cancellation",
+        team: "A retention callback for the account manager, marked so it is handled before the renewal date",
+      },
+    ],
+    setup: [
+      {
+        title: "Write the quote intake by line of business",
+        detail: "A personal auto quote, a homeowners quote, and a small commercial quote need different details. Keep each list to what your agents actually need before the first conversation.",
+      },
+      {
+        title: "Load the claims number for each carrier you write",
+        detail: "The receptionist gives the client the right carrier's claims line along with your agency's own instructions. If the caller does not know their carrier, it takes their details and alerts the account manager instead of guessing.",
+      },
+      {
+        title: "Route service work to the right CSR",
+        detail: "By client, by line of business, or by the split your office already uses. Certificate requests with a job start date are marked so they are handled first.",
+      },
+      {
+        title: "Approve the script with your compliance contact",
+        detail: "Your agency decides how the receptionist explains that it is not a licensed agent, what it may say about carriers and products, and when a caller is passed to a person. Licensing rules differ by state, so have counsel or your compliance contact review it before launch.",
+      },
+    ],
+    limitsHeading: "What stays with your licensed staff",
+    limits: [
+      "Coverage opinions, quotes, binding, and policy changes. Only licensed staff should handle those, and state licensing rules apply, so have counsel or your compliance contact review the script.",
+      "Claims decisions. Claims go through the carrier's process, and the receptionist passes the call to a person rather than saying what a policy will pay.",
+      "Card and bank details. The AI receptionist does not take them unless your agency's own secure payment link is used, and the safest default is to send clients to your agency's payment process.",
+      "Calling or texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live insurance answering service?",
+    compare: [
+      "Live services give callers a human voice, and some offer an answering service for insurance agents specifically. They usually charge per minute or per call, and most take a message and pass it on, so a quote shopper still waits for a callback and may phone another agency in the meantime.",
+      "The AI receptionist asks every quote question on your list, answers several callers at once, and books straight into an agent's calendar. It is a weaker fit if most of your calls come from long-standing clients who expect to reach their own account manager. Look at a week of your calls to see how many were new quote requests and how many were service work.",
+    ],
+    faqs: [
+      {
+        q: "How much does an insurance agency answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or gathering quote details and booking calls. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it work with our agency management system?",
+        a: "It depends on what your system allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, quote details and service requests can be sent to your team by email or text.",
+      },
+      {
+        q: "What happens when a client calls about a claim?",
+        a: "It checks that everyone is safe, gives the claims number for that client's carrier, and takes a short note of what happened. It does not say whether the loss is covered. The account manager gets an alert so a person can follow up.",
+      },
+      {
+        q: "Can it quote or bind a policy?",
+        a: "No. Quoting, binding, and coverage advice stay with your licensed staff. The receptionist gathers the details your agents need and books the conversation, so the quote can start sooner.",
+      },
+      {
+        q: "Does it suit independent and captive agencies?",
+        a: "Both. An independent agency can give it the claims numbers and service rules for each carrier it writes. A captive agency usually follows one carrier's process, which keeps the script simpler. Either way, calls are answered in your agency's name.",
+      },
+    ],
+    industry: "professional-firms",
+    posts: ["ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business", "how-much-does-an-ai-receptionist-cost"],
   },
   {
     slug: "property-management",
