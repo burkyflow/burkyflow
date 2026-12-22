@@ -2,19 +2,13 @@
 
 import { useEffect } from "react";
 import { site } from "@/lib/site";
-
-declare global {
-  interface Window {
-    dataLayer?: Record<string, unknown>[];
-  }
-}
+import { trackEvent } from "@/lib/analytics";
 
 const bookingOrigin = new URL(site.booking.src).origin;
 const calendarId = site.booking.src.split("/").pop();
 
 // Reads the messages the GoHighLevel calendar posts to this page and turns two
-// of them into analytics events (Google Tag Manager picks them up from the
-// dataLayer). Checked against a real booking on Dec 22, 2026:
+// of them into Google Analytics events (see lib/analytics.ts). Checked against a real booking on Dec 22, 2026:
 // - ["set-sticky-contacts", "_ud", ...] when the visitor submits their details
 //   (it carries their name, email, and phone, none of which is passed on);
 // - ["msgsndr-booking-complete", { calendarId }] when the meeting is booked.
@@ -28,9 +22,7 @@ export function BookingTracker() {
     const send = (event: string) => {
       if (sent.has(event)) return;
       sent.add(event);
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event,
+      trackEvent(event, {
         booking_calendar: calendarId,
         booking_page: window.location.pathname,
       });

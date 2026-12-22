@@ -20,6 +20,8 @@ export const site = {
   // Google Tag Manager container. It carries Google Analytics (property
   // "BurkyFlow Website", measurement ID G-J8D657QEG8), so do not add gtag.js too.
   gtmId: "GTM-56P35MDT",
+  // The same GA4 measurement ID, used by lib/analytics.ts to send events.
+  gaMeasurementId: "G-J8D657QEG8",
   // Meta (Facebook) Pixel - for ad attribution & retargeting on the funnels.
   metaPixelId: "2518081575289161",
   // Meta Test Events code. ⚠️ Only for testing - routes real PageViews into
