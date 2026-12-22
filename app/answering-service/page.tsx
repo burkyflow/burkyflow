@@ -12,7 +12,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Answering Services by Industry, 24/7 With AI",
   description:
-    "Answering services by industry: HVAC, plumbing, auto repair, dental, medical, legal, and property management. See which calls get booked for you.",
+    "Answering services by industry: HVAC, plumbing, auto repair, dental, medical, legal, property management, and real estate. See what gets booked.",
   path: "/answering-service",
 });
 
@@ -69,7 +69,7 @@ const faqs = [
   },
   {
     q: "My trade is not listed. Can you still help?",
-    a: "Yes. These pages cover seven trades in detail, and the same setup can work for other businesses that take bookings by phone. Tell us which calls you get and we will say plainly whether it fits.",
+    a: "Yes. These pages cover eight trades in detail, and the same setup can work for other businesses that take bookings by phone. Tell us which calls you get and we will say plainly whether it fits.",
   },
 ];
 

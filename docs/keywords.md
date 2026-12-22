@@ -141,9 +141,9 @@ Volumes and difficulty from OpenSEO; page one checked the same day. Google shows
 | medical office answering service / answering service for medical offices | 720 | 0 | `/answering-service/medical-office`. Done. |
 | plumber, plumbing answering service | 590 | 0 | `/answering-service/plumbing`. Done. |
 | automotive answering service | 210 | 19 | `/answering-service/auto-repair`. Done Dec 22. OpenSEO has no volume for "auto repair answering service", but Search Console shows demand (see below). |
-| real estate answering service | 880 | 0 | Not used yet. Possible eighth page. |
+| real estate answering service | 880 | 0 | `/answering-service/real-estate` (added Dec 22, 2026). |
 | ai receptionist for dental office / for medical office | 480 / 210 | 0 / 15 | `/industries/healthcare` title and H1. Done. |
-| ai receptionist for real estate | 170 | 0 | Not used yet. |
+| ai receptionist for real estate | 170 | 0 | Real Estate answering page body. |
 | ai automation services | 720 | 0 | Not used yet. |
 | aeo services / answer engine optimization services | 480 / 720 | 3 / 24 | AEO service page title. Done. |
 

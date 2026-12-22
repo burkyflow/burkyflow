@@ -83,6 +83,7 @@ Each page lists the calls that trade gets, what the AI Receptionist does with ea
  - Medical Office Answering Service (emergency rules, refills, referrals, scheduling): https://www.burkyflow.com/answering-service/medical-office
  - Law Firm Answering Service (after-hours intake, deadlines, consultations): https://www.burkyflow.com/answering-service/law-firm
  - Property Management Answering Service (maintenance emergencies, requests, showings): https://www.burkyflow.com/answering-service/property-management
+ - Real Estate Answering Service (sign calls, buyer and seller qualifying, showing and listing appointments): https://www.burkyflow.com/answering-service/real-estate
 
 ## Case studies
 
