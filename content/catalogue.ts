@@ -58,7 +58,7 @@ export const automationBranch: Branch = {
       slug: "ai-voice-receptionist",
       name: "AI Receptionist",
       bestFit: "Home services, dental, medspa, law firms, real estate, anyone losing leads to missed calls or after-hours inquiries.",
-      pitch: "You will never lose a lead to a missed call again, and you will book appointments while you sleep.",
+      pitch: "Every call gets answered, day or night, so fewer leads slip away and appointments get booked while you sleep.",
       packages: [
         {
           tier: "Voice Lite",
@@ -267,7 +267,7 @@ export const automationBranch: Branch = {
       slug: "aeo-geo",
       name: "AEO & GEO (AI Search Visibility)",
       bestFit: "Professional firms, B2B SaaS, and any business whose buyers ask AI for recommendations.",
-      pitch: "Get your business cited inside ChatGPT, Perplexity, Claude, and Google AI Overviews, the new SEO.",
+      pitch: "Make your business easy for ChatGPT, Perplexity, Claude, and Google AI Overviews to find, trust, and cite.",
       packages: [
         {
           tier: "AEO Baseline",
