@@ -804,6 +804,100 @@ export const answeringPages: AnsweringPage[] = [
     posts: ["ai-receptionist-vs-answering-service", "ai-receptionist-or-ai-agent", "how-much-does-an-ai-receptionist-cost"],
   },
   {
+    slug: "insurance-agency",
+    name: "Insurance Agency Answering Service",
+    seoTitle: "Insurance Agency Answering Service, After Hours",
+    seoDescription:
+      "An insurance agency answering service that gathers quote details, books licensed agents, gives claims callers the carrier's line, and logs service requests.",
+    h1: "Insurance agency answering service that sends every call to the right desk",
+    lead: "Insurance callers want very different things: a quote, help after an accident, a new ID card, or to cancel. An AI receptionist finds out which, gathers what your team needs, and passes each call to the right person.",
+    intro: [
+      "An insurance agency answering service handles a mix that most businesses do not. A shopper wants a quote on Saturday morning. A client has just been in an accident and wants to know what to do. Another needs a certificate of insurance before a job starts tomorrow. Each of those calls belongs with a different person, and many arrive after your office has closed.",
+      "A message pad treats them all the same. Our AI receptionist works from a script your agency approves: it gathers the details your quoting needs and books a call with a licensed agent, gives a client with a claim the carrier's 24/7 claims number you provide, and turns policy service requests into tasks for your CSRs. It does not quote, bind, or say whether something is covered. Those decisions stay with your licensed staff.",
+    ],
+    calls: [
+      {
+        call: "Quote request for auto, home, renters, or a small business",
+        ai: "Collects the details your quoting needs, such as drivers, vehicles, property address, current carrier, and renewal date, then books a call with a licensed agent",
+        team: "A booked quote call with the information already gathered, so the agent can prepare before the conversation",
+      },
+      {
+        call: "An accident, a theft, or damage to a home or vehicle",
+        ai: "Checks that everyone is safe and sends anyone hurt to 911 first, gives the carrier's 24/7 claims number you provide, and takes the basic details without saying what is covered",
+        team: "An alert to the client's account manager with the date, what happened, and the carrier",
+      },
+      {
+        call: "ID card, adding a driver or vehicle, or a certificate of insurance",
+        ai: "Takes the policy, the change requested, and any deadline, and explains that a person will confirm the change",
+        team: "A service task for your CSRs, with certificate holder details and due dates filled in",
+      },
+      {
+        call: "Billing or payment question",
+        ai: "Answers only what you have approved and points the caller to your agency's payment process instead of taking card details",
+        team: "A task for the account manager when a client says a payment is late or a policy may lapse",
+      },
+      {
+        call: "Cancellation, a renewal increase, or a request to shop the policy",
+        ai: "Asks the reason and the renewal date, and does not process the cancellation",
+        team: "A retention callback for the account manager, marked so it is handled before the renewal date",
+      },
+    ],
+    setup: [
+      {
+        title: "Write the quote intake by line of business",
+        detail: "A personal auto quote, a homeowners quote, and a small commercial quote need different details. Keep each list to what your agents actually need before the first conversation.",
+      },
+      {
+        title: "Load the claims number for each carrier you write",
+        detail: "The receptionist gives the client the right carrier's claims line along with your agency's own instructions. If the caller does not know their carrier, it takes their details and alerts the account manager instead of guessing.",
+      },
+      {
+        title: "Route service work to the right CSR",
+        detail: "By client, by line of business, or by the split your office already uses. Certificate requests with a job start date are marked so they are handled first.",
+      },
+      {
+        title: "Approve the script with your compliance contact",
+        detail: "Your agency decides how the receptionist explains that it is not a licensed agent, what it may say about carriers and products, and when a caller is passed to a person. Licensing rules differ by state, so have counsel or your compliance contact review it before launch.",
+      },
+    ],
+    limitsHeading: "What stays with your licensed staff",
+    limits: [
+      "Coverage opinions, quotes, binding, and policy changes. Only licensed staff should handle those, and state licensing rules apply, so have counsel or your compliance contact review the script.",
+      "Claims decisions. Claims go through the carrier's process, and the receptionist passes the call to a person rather than saying what a policy will pay.",
+      "Card and bank details. The AI receptionist does not take them unless your agency's own secure payment link is used, and the safest default is to send clients to your agency's payment process.",
+      "Calling or texting callers afterward without their consent. Follow-up messages should follow consent and opt-out rules, so have counsel review how yours are set up.",
+    ],
+    compareHeading: "AI or a live insurance answering service?",
+    compare: [
+      "Live services give callers a human voice, and some offer an answering service for insurance agents specifically. They usually charge per minute or per call, and most take a message and pass it on, so a quote shopper still waits for a callback and may phone another agency in the meantime.",
+      "The AI receptionist asks every quote question on your list, answers several callers at once, and books straight into an agent's calendar. It is a weaker fit if most of your calls come from long-standing clients who expect to reach their own account manager. Look at a week of your calls to see how many were new quote requests and how many were service work.",
+    ],
+    faqs: [
+      {
+        q: "How much does an insurance agency answering service cost?",
+        a: "Live services usually charge by the minute or by the call. Ours is a setup fee plus a monthly fee based on call volume and what the receptionist does, such as taking messages only or gathering quote details and booking calls. We quote it after looking at your call logs.",
+      },
+      {
+        q: "Does it work with our agency management system?",
+        a: "It depends on what your system allows. Tell us which one you use and we will confirm what is possible before you commit. If it cannot be connected directly, quote details and service requests can be sent to your team by email or text.",
+      },
+      {
+        q: "What happens when a client calls about a claim?",
+        a: "It checks that everyone is safe, gives the claims number for that client's carrier, and takes a short note of what happened. It does not say whether the loss is covered. The account manager gets an alert so a person can follow up.",
+      },
+      {
+        q: "Can it quote or bind a policy?",
+        a: "No. Quoting, binding, and coverage advice stay with your licensed staff. The receptionist gathers the details your agents need and books the conversation, so the quote can start sooner.",
+      },
+      {
+        q: "Does it suit independent and captive agencies?",
+        a: "Both. An independent agency can give it the claims numbers and service rules for each carrier it writes. A captive agency usually follows one carrier's process, which keeps the script simpler. Either way, calls are answered in your agency's name.",
+      },
+    ],
+    industry: "professional-firms",
+    posts: ["ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business", "how-much-does-an-ai-receptionist-cost"],
+  },
+  {
     slug: "property-management",
     name: "Property Management Answering Service",
     seoTitle: "Property Management Answering Service, 24/7",
