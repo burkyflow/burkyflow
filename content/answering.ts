@@ -221,7 +221,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "home-services",
-    posts: ["automated-lead-triage-n8n-voice-ai", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
+    posts: ["book-more-jobs-after-hours-missed-calls", "stop-every-simultaneous-missed-call-answering", "estimate-follow-up-crm-unanswered-quotes"],
   },
   {
     slug: "plumbing",
@@ -319,7 +319,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "home-services",
-    posts: ["missed-calls-are-lost-revenue", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
+    posts: ["ai-answering-service-for-small-business", "book-more-jobs-after-hours-missed-calls", "estimate-follow-up-crm-unanswered-quotes"],
   },
   {
     slug: "contractor",
@@ -614,7 +614,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "healthcare",
-    posts: ["automated-lead-triage-n8n-voice-ai", "ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business"],
+    posts: ["book-more-jobs-after-hours-missed-calls", "ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business"],
   },
   {
     slug: "veterinary",
@@ -801,7 +801,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "professional-firms",
-    posts: ["ai-receptionist-vs-answering-service", "ai-receptionist-or-ai-agent", "how-much-does-an-ai-receptionist-cost"],
+    posts: ["ai-receptionist-vs-answering-service", "ai-answering-service-for-small-business", "how-much-does-an-ai-receptionist-cost"],
   },
   {
     slug: "insurance-agency",
@@ -993,7 +993,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "real-estate",
-    posts: ["book-more-jobs-after-hours-missed-calls", "stop-every-simultaneous-missed-call-answering", "ai-receptionist-or-ai-agent"],
+    posts: ["book-more-jobs-after-hours-missed-calls", "stop-every-simultaneous-missed-call-answering", "how-much-does-an-ai-receptionist-cost"],
   },
   {
     slug: "real-estate",
@@ -1186,7 +1186,7 @@ export const answeringPages: AnsweringPage[] = [
       },
     ],
     industry: "automotive",
-    posts: ["stop-every-simultaneous-missed-call-answering", "declined-repair-is-a-financing-lead", "increase-repeat-bookings-database-reactivation-strategies"],
+    posts: ["stop-every-simultaneous-missed-call-answering", "book-more-jobs-after-hours-missed-calls", "increase-repeat-bookings-database-reactivation-strategies"],
   },
 ];
 

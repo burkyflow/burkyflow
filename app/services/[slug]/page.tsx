@@ -47,11 +47,8 @@ const serviceGuides: Record<string, string[]> = {
     "how-much-does-an-ai-receptionist-cost",
     "ai-receptionist-vs-answering-service",
     "ai-answering-service-for-small-business",
-    "ai-receptionist-or-ai-agent",
-    "missed-calls-are-lost-revenue",
     "book-more-jobs-after-hours-missed-calls",
     "stop-every-simultaneous-missed-call-answering",
-    "automated-lead-triage-n8n-voice-ai",
   ],
 };
 
