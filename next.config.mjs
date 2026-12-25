@@ -25,6 +25,27 @@ const nextConfig = {
   // Renamed slugs keep their old links working and pass ranking to the new URL.
   async redirects() {
     return [
+      // Blog cleanup, 24 Dec 2026: weak posts removed or merged (Atta approved).
+      { source: "/blog/automated-employee-onboarding-n8n-ai-notion", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/automating-competitive-intelligence-n8n-tavily", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/building-multi-tool-ai-agent-n8n-competitor-intelligence", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/self-correcting-ai-data-extraction-n8n", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/n8n-3-0-breaking-changes-ai-agent-migration", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/scale-n8n-ai-agents-nodes-as-tools", destination: "/services/workflow-automation", permanent: true },
+      { source: "/blog/automate-gohighlevel-noshow-recovery-n8n", destination: "/services/crm-lead-systems", permanent: true },
+      { source: "/blog/missed-calls-are-lost-revenue", destination: "/missed-calls", permanent: true },
+      { source: "/blog/one-engine-many-funnels", destination: "/services/crm-lead-systems", permanent: true },
+      { source: "/blog/declined-repair-is-a-financing-lead", destination: "/industries/automotive", permanent: true },
+      { source: "/blog/service-drive-acquisition-cheapest-used-cars", destination: "/blog/dealership-missed-calls-voicemail-leak", permanent: true },
+      { source: "/blog/legitimate-vehicle-service-contract-call", destination: "/blog/fi-revenue-lost-after-delivery", permanent: true },
+      { source: "/blog/lower-your-payment-beats-buy-a-car", destination: "/industries/auto-finance", permanent: true },
+      { source: "/blog/negative-equity-car-loan-not-a-dead-deal", destination: "/industries/auto-finance", permanent: true },
+      { source: "/blog/ai-receptionist-or-ai-agent", destination: "/blog/ai-answering-service-for-small-business", permanent: true },
+      { source: "/blog/automated-lead-triage-n8n-voice-ai", destination: "/blog/book-more-jobs-after-hours-missed-calls", permanent: true },
+      { source: "/blog/boost-job-volume-sms-reactivation-dead-leads", destination: "/blog/increase-repeat-bookings-database-reactivation-strategies", permanent: true },
+      { source: "/blog/your-crm-is-a-revenue-list", destination: "/blog/increase-repeat-bookings-database-reactivation-strategies", permanent: true },
+      { source: "/blog/hvac-install-base-is-a-service-drive", destination: "/blog/increase-repeat-bookings-database-reactivation-strategies", permanent: true },
+      { source: "/blog/cited-expert-ai-search-local-service-pros", destination: "/blog/get-recommended-by-chatgpt-google-ai-overviews", permanent: true },
       {
         source: "/case-studies/dr-shifton-neurology",
         destination: "/case-studies/specialized-neurology-practice",

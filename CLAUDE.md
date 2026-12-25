@@ -36,9 +36,10 @@ Marketing site for BurkyFlow (burkyflow.com). Next.js 16 App Router, React 18, T
 
 ## Blog
 
-- **New posts go through the Blog Studio pipeline** (`.claude/skills/blog-studio/SKILL.md`): phrase check, who-ranks check, two drafts, blind judge, fact-check, then `npm run blog:lint -- <file>` must PASS before Atta reviews it. Briefs are kept in `docs/briefs/`.
+- **Every blog topic gets the full Blog Studio team** (`.claude/skills/blog-studio/SKILL.md`, Atta's rule): a topic lead, 4 SEO experts, 4 writers, a blind judge, an editor, a voice pass (`.claude/skills/humanizer/SKILL.md`, adapted from blader/humanizer; its BurkyFlow rules forbid adding facts or dashes) and a fact-checker. Posts are written from zero, never copy-edited, including rewrites of live posts. `npm run blog:lint -- <file>` must PASS before Atta reviews it. Briefs are kept in `docs/briefs/`.
 - `npm run blog:lint -- --all` reports every post's errors and warnings without failing; use it to find posts worth fixing.
-- Posts live in `content/posts/*.mdx` and `content/blog/*.md`. Unscheduled drafts live in `content/drafts/`, which the site does not read. Front matter: `title`, `date`, `description`, `slug`, `category`, optional `seoTitle`, `image`, `tags`, `keywords`, `updated`.
+- Posts show the byline "By BurkyFlow Team" (Atta, 25 Dec 2026), never a personal name. Covers for new posts are our own WebP files in `public/images/blog/<slug>.webp`, set with `image:` in front matter.
+- Posts live in `content/posts/*.mdx` and `content/blog/*.md`. The old drafts were deleted on 24 Dec 2026; their topic ideas are in `docs/drafts-plan.md`. Front matter: `title`, `date`, `description`, `slug`, `category`, optional `seoTitle`, `image`, `tags`, `keywords`, `updated`.
 - A post dated after today is not published: it stays out of the list, sitemap, and feed until a build on or after its date. Builds happen on each push to `main`, so a scheduled post appears at the next deploy on or after its date.
 - `category` must exactly match a topic label to get its tab and colour: "AI Agents & n8n", "Missed Calls", "CRM & Reactivation", "Search Visibility", "Dealership and Auto Finance", "Workflow Automation" (the n8n automation's category). Topics are defined in `components/BlogCard.tsx`.
 - Covers are unique per post: each post takes the next unused photo from its topic pool in `content/photos.ts`. When a pool runs out the build logs a warning; add photos rather than reusing.

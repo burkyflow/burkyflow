@@ -58,10 +58,10 @@ const proofStudies = caseStudies
   .slice(0, 4);
 
 const readingList = [
-  "missed-calls-are-lost-revenue",
   "book-more-jobs-after-hours-missed-calls",
   "stop-every-simultaneous-missed-call-answering",
-  "automated-lead-triage-n8n-voice-ai",
+  "ai-receptionist-vs-answering-service",
+  "how-much-does-an-ai-receptionist-cost",
 ]
   .map((slug) => posts.find((post) => post.slug === slug))
   .filter((post): post is (typeof posts)[number] => Boolean(post));

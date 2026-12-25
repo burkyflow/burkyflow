@@ -3,7 +3,7 @@
 // Tuesday (a Monday is allowed), at least 10 days apart, never two on one date.
 //
 // Run `npm run blog:schedule`. It exits with an error when a post dated after today
-// breaks one of those rules. Posts in content/drafts are not published and not checked.
+// breaks one of those rules.
 import matter from "gray-matter";
 import { readdirSync, readFileSync, existsSync } from "node:fs";
 import { join } from "node:path";

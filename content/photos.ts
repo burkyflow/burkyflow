@@ -23,23 +23,13 @@ export const industryPhotos: Record<string, string> = {
 
 // Per-post picks. A post can also set `image:` in its front matter.
 export const postPhotos: Record<string, string> = {
-  "missed-calls-are-lost-revenue": "https://images.unsplash.com/photo-1646324554833-f0b6a479fa5d",
-  "your-crm-is-a-revenue-list": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3",
-  "automating-competitive-intelligence-n8n-tavily": "https://images.unsplash.com/photo-1588600878108-578307a3cc9d",
-  "building-multi-tool-ai-agent-n8n-competitor-intelligence": "https://images.unsplash.com/photo-1551434678-e076c223a692",
-  "self-correcting-ai-data-extraction-n8n": "https://images.unsplash.com/photo-1707157281599-d155d1da5b4c",
   "n8n-ai-agent-fallback-gpt-gemini": "https://images.unsplash.com/photo-1564457461758-8ff96e439e83",
-  "n8n-3-0-breaking-changes-ai-agent-migration": "https://images.unsplash.com/photo-1629904853893-c2c8981a1dc5",
-  "scale-n8n-ai-agents-nodes-as-tools": "https://images.unsplash.com/photo-1646617747563-4f080bddf282",
   "n8n-mcp-server-trigger-claude-cursor": "https://images.unsplash.com/photo-1573164574472-797cdf4a583a",
   "estimate-follow-up-crm-unanswered-quotes": "https://images.unsplash.com/photo-1742112125635-6f8201c6ee3f",
   "get-recommended-by-chatgpt-google-ai-overviews": "https://images.unsplash.com/photo-1745674684408-59f9def201d2",
   // Pinned from the topic sets so adding photos to a set never changes these covers.
   "ai-receptionist-vs-answering-service": "https://images.unsplash.com/photo-1753164597612-5e71b83fda91",
   "building-self-healing-n8n-workflows-ai-agents": "https://images.unsplash.com/photo-1545665277-5937489579f2",
-  "automate-gohighlevel-noshow-recovery-n8n": "https://images.unsplash.com/photo-1758519289074-9de36003622b",
-  "automated-lead-triage-n8n-voice-ai": "https://images.unsplash.com/photo-1758873272222-ccd8c4296864",
-  "automated-employee-onboarding-n8n-ai-notion": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158",
 };
 
 // New posts without their own photo take the first photo in their topic's set that no

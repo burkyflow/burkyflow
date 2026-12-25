@@ -1,6 +1,6 @@
 # Judge rubric
 
-Score each draft 1 to 5 on every line (5 = best on page 1 of Google today, 3 = fine but ordinary, 1 = fails). Total out of 50. Below 38 goes back for a rewrite.
+Score each draft 1 to 5 on every line (5 = best on page 1 of Google today, 3 = fine but ordinary, 1 = fails). Total out of 50. Below 40 goes back for a rewrite.
 
 | # | Criterion | What a 5 looks like |
 |---|---|---|

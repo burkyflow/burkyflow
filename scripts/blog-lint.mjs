@@ -148,6 +148,33 @@ function lint(file, all) {
   const filler = FILLER.filter((f) => lower.includes(f));
   if (filler.length >= 4) errors.push(`AI filler words: ${filler.join(", ")}`);
   else if (filler.length) warns.push(`filler words to cut: ${filler.join(", ")}`);
+  // Invisible characters (zero-width, direction marks, soft hyphens, BOM, tag characters).
+  const hidden = (raw.match(/[\u00AD\u200B-\u200F\u202A-\u202E\u2060-\u2064\uFEFF]|[\u{E0000}-\u{E007F}]/gu) || []).length;
+  if (hidden) errors.push(`${hidden} invisible character(s) (zero-width, direction mark, BOM or similar): delete them`);
+  // Hyphens used as dashes in prose (" - " or "--"), outside lists, tables, code and HTML.
+  const dashLines = content
+    .replace(/```[\s\S]*?```/g, "")
+    .split("\n")
+    .filter((l) => !/^\s*([-*+] |\||<|#|---)/.test(l) && /\S\s(?:--?)\s\S|\w--\w/.test(l.replace(/`[^`]*`/g, "")));
+  if (dashLines.length) errors.push(`${dashLines.length} line(s) use " - " or "--" as a dash: use a comma, colon, period or parentheses`);
+  // Sentence-level AI tells (see .claude/skills/humanizer/SKILL.md).
+  const TELLS = [
+    [/\bnot (just|only|merely|simply) [^.?!]{1,60}?,? but\b/gi, "not just X, but Y"],
+    [/\bit'?s not (about )?[^.?!]{1,40}\. it'?s\b/gi, "it's not X. It's Y"],
+    [/\bhere'?s the (thing|kicker|catch|truth)\b/gi, "here's the thing"],
+    [/\blet'?s (dive|dig) in\b/gi, "let's dive in"],
+    [/\blet that sink in\b/gi, "let that sink in"],
+    [/\b(that'?s|this is) the real (win|story|lesson)\b/gi, "that's the real win"],
+    [/\bat its core\b/gi, "at its core"],
+    [/\b(serves|stands) as (a|an|the)\b/gi, "serves as / stands as (use is)"],
+    [/,\s(highlighting|underscoring|showcasing|reflecting|symbolizing)\b/gi, ", highlighting/underscoring..."],
+    [/\b(great question|i hope this helps|happy to help|feel free to reach out)\b/gi, "chatbot leftovers"],
+    [/\b(experts|studies|research) (say|says|show|shows|suggest|suggests)\b(?![^.]*\]\()/gi, "experts say (name the source)"],
+  ];
+  const tells = TELLS.map(([re, label]) => [label, (text.match(re) || []).length]).filter(([, n]) => n);
+  const tellCount = tells.reduce((a, [, n]) => a + n, 0);
+  if (tellCount >= 4) errors.push(`AI sentence tells (${tellCount}): ${tells.map(([l, n]) => `${l} x${n}`).join(", ")}; run the humanizer voice pass`);
+  else if (tellCount) warns.push(`AI sentence tells to fix: ${tells.map(([l, n]) => `${l} x${n}`).join(", ")}`);
 
   // Numbers that need a source: percentages, money, multipliers, "X out of Y".
   const sentences = content.replace(/^#.*$/gm, "").split(/(?<=[.!?])\s+/);

@@ -4,7 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft } from "lucide-react";
 import { BlogCard, postTopic, topicService, topicSecondService } from "@/components/BlogCard";
-import { photoShare, photoSrc } from "@/content/photos";
+import { photoSrc } from "@/content/photos";
+import { ogAlt, ogImageUrl } from "@/lib/blog-og-meta";
 import { cn } from "@/lib/utils";
 import { posts, getPost } from "@/content/blog";
 import { pageMetadata, articleLd, breadcrumbLd, faqPageLd } from "@/lib/seo";
@@ -25,7 +26,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: post.seoTitle ?? post.title,
     description: post.excerpt,
     path: `/blog/${post.slug}`,
-    image: { url: photoShare(postTopic(post).photo), alt: `Cover photo for ${post.title}` },
+    // Branded share card (cover photo, title, topic, logo) from ./og.png/route.tsx.
+    image: { url: ogImageUrl(post), alt: ogAlt(post) },
   });
   return { ...meta, openGraph: { ...meta.openGraph, type: "article", publishedTime: post.date, modifiedTime: post.modified, authors: [`${site.url}/about`] } };
 }
@@ -48,7 +50,7 @@ export default async function BlogPost({ params }: { params: Promise<Params> }) 
   return (
     <>
       {post.faqs && <JsonLd data={faqPageLd(post.faqs.map((f) => ({ q: f.question, a: f.answer })))} />}
-      <JsonLd data={[articleLd(post, photoShare(photo)), breadcrumbLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
+      <JsonLd data={[articleLd(post, ogImageUrl(post)), breadcrumbLd([{ name: "Home", path: "/" }, { name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])]} />
       <article className="section">
         <div className="container-page mx-auto max-w-2xl">
           <Link
@@ -77,7 +79,11 @@ export default async function BlogPost({ params }: { params: Promise<Params> }) 
               {theme.label}
             </span>
             <span>
-              <time dateTime={post.date}>{fmt(post.date)}</time> &middot; {post.readMinutes} min read
+              By{" "}
+              <Link href="/about" rel="author" className="font-medium text-foreground/80 hover:text-foreground">
+                BurkyFlow Team
+              </Link>{" "}
+              &middot; <time dateTime={post.date}>{fmt(post.date)}</time> &middot; {post.readMinutes} min read
               {post.modified !== post.date && <> &middot; Updated <time dateTime={post.modified}>{fmt(post.modified)}</time></>}
             </span>
           </p>
