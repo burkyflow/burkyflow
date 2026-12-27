@@ -12,7 +12,7 @@ export default function PrivacyPage() {
     <section className="section">
       <div className="container-page mx-auto max-w-3xl">
         <h1 className="text-3xl font-semibold">Privacy Policy</h1>
-        <p className="mt-4 text-muted-foreground">Last updated: July 21, 2026</p>
+        <p className="mt-4 text-muted-foreground">Last updated: December 22, 2026</p>
 
         <p className="mt-6">
           {site.legalName} (“we”, “us”, “our”) operates {site.url} (the “Site”). This Privacy
@@ -105,6 +105,28 @@ export default function PrivacyPage() {
           You can control cookies through your browser settings; disabling certain cookies may
           affect Site functionality.
         </p>
+        <ul className="mt-3 list-disc pl-6">
+          <li>
+            <strong>Google Analytics</strong>, loaded through Google Tag Manager, measures how
+            visitors use the Site, such as pages viewed, and whether someone books a call or taps
+            our phone number or email address. We do not send your name, email, or phone number to
+            Google Analytics. You can opt out with Google&apos;s{" "}
+            <a
+              href="https://tools.google.com/dlpage/gaoptout"
+              className="underline"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              browser add-on
+            </a>
+            .
+          </li>
+          <li>
+            <strong>Meta Pixel.</strong> Some of our advertising landing pages, and our booking
+            calendar, use the Meta Pixel so we can measure our Facebook and Instagram ads. You can
+            manage how Meta uses this data in your Meta ad preferences.
+          </li>
+        </ul>
 
         <h2 className="mt-6 text-xl font-semibold">Data retention</h2>
         <p className="mt-3">
