@@ -31,12 +31,12 @@ In priority order; skip rows marked Done. Rewrites do not count toward the 2 new
 
 From `docs/drafts-plan.md` (its source drafts were deleted; use only the topic, phrase and information-gain idea). The SEO team re-checks each phrase before writing.
 
-**The cloud job takes the first row not marked Done** (on 25 Dec 2026 that is #2, Human in the Loop Automation), and it must not write any topic in the "Already written" list below.
+**The cloud job takes the first row not marked Done** (on 1 Jan 2027 that is #3, F&I Products Explained), and it must not write any topic in the "Already written" list below.
 
 | # | Working title | Primary (vol / KD) |
 |---|---|---|
 | 1 | ~~GoHighLevel Pricing~~ **Done** (scheduled 2027-07-13) | gohighlevel pricing (5,400 / 12) |
-| 2 | Human in the Loop Automation: Where People Belong in an AI System | human in the loop automation (210 / 37) |
+| 2 | ~~Human in the Loop Automation~~ **Done** (scheduled 2027-07-27) | human in the loop automation (210 / 37) |
 | 3 | F&I Products Explained: Why Each Gets Declined and When to Offer It Again | f&i products (140 / 9) |
 | 4 | ~~Equity Mining for Dealers~~ **Done** (scheduled 2027-01-26) | equity mining (90 / 0) |
 | 5 | Lease Maturity: How Dealers Work the Last 120 Days of a Lease | lease maturity (90 / 17) |
@@ -65,8 +65,9 @@ Written by the full team on 24 and 25 Dec 2026, fixed after a strict review, mer
 | 2027-06-08 | auto-repair-shop-marketing | auto repair shop marketing |
 | 2027-06-22 | how-to-get-more-google-reviews | how to get more google reviews |
 | 2027-07-13 | gohighlevel-pricing | gohighlevel pricing |
+| 2027-07-27 | human-in-the-loop-automation | human in the loop automation |
 
-New-post dates are booked through 13 Jul 2027. The next free dates are **27 Jul 2027**, then 10 Aug 2027 (`npm run blog:schedule` prints them).
+New-post dates are booked through 27 Jul 2027. The next free dates are **10 Aug 2027**, then 24 Aug 2027 (`npm run blog:schedule` prints them).
 
 ## Removed 24 Dec 2026 (redirected in `next.config.mjs`)
 
